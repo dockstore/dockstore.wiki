@@ -248,7 +248,14 @@ rm -rf bamstats_report.html bamstats_report.html.data
 You can see it just executes the BAMStats jar, passing in the GB of memory and the BAM
 file while collecting the output HTML report as a zip file followed by cleanup.
 
-LEFT OFF HERE: output 
+The `-v` parameter used earlier is mounting the current working directory into
+`/home/ubuntu` which was the directory we worked in when running `/usr/local/bin/bamstats`
+above. The net effect is when you exit the Docker container you're left with a
+`bamstats_report.zip` file in the current directory.  This is a key point,
+it shows you how files are retrieved from inside a Docker container.
+
+You can now unzip and examine the `bamstats_report.zip` file on your computer
+to see what type of reports are created by this tool.
 
 ## Quay.io
 
