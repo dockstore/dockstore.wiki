@@ -101,23 +101,69 @@ Here's my sample [Dockerfile](https://github.com/briandoconnor/dockstore-tool-ba
 # Dockerfile to build a sample tool container for BAMStats
 #############################################################
 
-# Set the base image to SeqWare
+# Set the base image to Ubuntu
 FROM ubuntu:14.04
 
 # File Author / Maintainer
 MAINTAINER Brian O'Connor <briandoconnor@gmail.com>
+
 # Setup packages
 USER root
 RUN apt-get -m update && apt-get install -y wget unzip openjdk-7-jre zip
-# get the tool
+
+# get the tool and install it in /usr/local/bin
 RUN wget -q http://downloads.sourceforge.net/project/bamstats/BAMStats-1.25.zip
 RUN unzip BAMStats-1.25.zip && \
     rm BAMStats-1.25.zip && \
     mv BAMStats-1.25 /opt/
 COPY bin/bamstats /usr/local/bin/
 RUN chmod a+x /usr/local/bin/bamstats
+
+# switch back to the ubuntu user so this tool (and the files written) are not owned by root
+USER ubuntu
+
+# by default /bin/bash is executed
 CMD ["/bin/bash"]
 ```
+
+This Dockerfile has a lot going on in it.  There are good tutorials online
+about the details of Dockerfile and its syntax.  An excellent resource is the
+Docker website itself, including the [Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
+webpage.  I'll highlight some sections below:
+
+```
+FROM ubuntu:14.04
+```
+
+This uses the ubuntu 14.04 base distribution.
+
+```
+MAINTAINER Brian O'Connor <briandoconnor@gmail.com>
+```
+You should include your name and contact information.
+
+```
+USER root
+RUN apt-get -m update && apt-get install -y wget unzip openjdk-7-jre zip
+RUN wget -q http://downloads.sourceforge.net/project/bamstats/BAMStats-1.25.zip
+RUN unzip BAMStats-1.25.zip && \
+    rm BAMStats-1.25.zip && \
+    mv BAMStats-1.25 /opt/
+COPY bin/bamstats /usr/local/bin/
+RUN chmod a+x /usr/local/bin/bamstats
+```
+This switches to the `root` user to perform software installs. It downloads
+BAMStats, unzips it, and installs it in the correct location, here it's
+`/usr/local/bin`.  Finally, this is made runnable by all users.
+
+```
+USER ubuntu
+
+# by default /bin/bash is executed
+CMD ["/bin/bash"]
+```
+The user is switched back to ubuntu to make file ownership easier and the default
+command for this Docker image is set to `/bin/bash` which is a typical default.  
 
 # Building Docker Images
 
@@ -132,6 +178,11 @@ CMD ["/bin/bash"]
 # Registering on Dockstore
 
 # Using Other Tools from Dockstore
+
+# General Tips
+
+* sudo and the docker command, make sure you set up Docker so you don't need sudo
+* try to use the default user in the container e.g. `ubuntu` when using Ubuntu
 
 # Advanced Tips
 
