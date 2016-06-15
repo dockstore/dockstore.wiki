@@ -138,7 +138,7 @@ FROM ubuntu:14.04
 This uses the ubuntu 14.04 base distribution.
 
 ```Dockerfile
-MAINTAINER Brian O'Connor <briandoconnor@gmail.com>
+MAINTAINER Brian OConnor <briandoconnor@gmail.com>
 ```
 You should include your name and contact information.
 
