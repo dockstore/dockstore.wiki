@@ -120,6 +120,7 @@ COPY bin/bamstats /usr/local/bin/
 RUN chmod a+x /usr/local/bin/bamstats
 
 # switch back to the ubuntu user so this tool (and the files written) are not owned by root
+RUN groupadd -r -g 1000 ubuntu && useradd -r -g ubuntu -u 1000 ubuntu
 USER ubuntu
 
 # by default /bin/bash is executed
@@ -149,20 +150,28 @@ RUN wget -q http://downloads.sourceforge.net/project/bamstats/BAMStats-1.25.zip
 RUN unzip BAMStats-1.25.zip && \
     rm BAMStats-1.25.zip && \
     mv BAMStats-1.25 /opt/
-COPY bin/bamstats /usr/local/bin/
-RUN chmod a+x /usr/local/bin/bamstats
 ```
 This switches to the `root` user to perform software installs. It downloads
 BAMStats, unzips it, and installs it in the correct location, here it's
-`/usr/local/bin`.  Finally, this is made runnable by all users.
+`/opt`.
 
 ```Dockerfile
+COPY bin/bamstats /usr/local/bin/
+RUN chmod a+x /usr/local/bin/bamstats
+```
+This copies the local helper script `bamstats` from the git checkout directory
+to `/usr/local/bin`.  This is an important example, it shows how to use `COPY`
+to copy files in the git directory structure to inside the Docker image.
+After copying to `/usr/local/bin` the script is made runnable by all users.
+
+```Dockerfile
+RUN groupadd -r -g 1000 ubuntu && useradd -r -g ubuntu -u 1000 ubuntu
 USER ubuntu
 
 # by default /bin/bash is executed
 CMD ["/bin/bash"]
 ```
-The user is switched back to ubuntu to make file ownership easier and the default
+The user `ubuntu` is created and switchedt to in order to make file ownership easier and the default
 command for this Docker image is set to `/bin/bash` which is a typical default.  
 
 # Building Docker Images
@@ -170,7 +179,7 @@ command for this Docker image is set to `/bin/bash` which is a typical default.
 Now that you've created the `Dockerfile` the next step is to build the image.
 The docker command line is used for this:
 
-    docker build -t quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 .
+    $> docker build -t quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 .
 
 The `.` is the path to the location of the Dockerfile, which is in the same directory here.
 The `-t` parameter is the "tag" that this Docker image will be called locally
@@ -182,17 +191,64 @@ switch over to the quay.io-built version.  The next part of the tag,
 `briandoconnor/dockstore-tool-bamstats`, denotes the name of the tool which
 is derived from the organization and repository name on GitHub.  Finally `1.25-3`
 denotes a version string, typically you want to sync that with releases on GitHub.
+In this case I'm working on release `1.25-3` so this is on a release branch.  However
+the most recent release via GitHub is the previous version `1.25-2`.  The
+ramifications of this will come up in the Quay section below.
 
 ![Release in Github](release.png)
 
 Really, you could use whatever you want for the tag but, practically, you want
 this to match what Quay will use so that's what I'm doing here.
-The tool should build normally and should exit without errors.  Check that
-the tool is now in your local Docker image cache:
+The tool should build normally and should exit without errors.  You should see
+something like:
 
-    docker images | grep bamstats  
+    Successfully built 01a7ccf55063
+
+Check that the tool is now in your local Docker image cache:
+
+    $> docker images | grep bamstats  
+    quay.io/briandoconnor/dockstore-tool-bamstats   1.25-3  01a7ccf55063   2 minutes ago   538.3 MB
 
 ## Locally
+
+OK, so you've built the image.  Now what?!  
+
+The next step will be to test the tool directly via Docker to ensure that
+your `Dockerfile` is valid and correctly installed the tool.  Here I'm executing
+the Docker image, launching it as a container (make sure you launch on a host with
+at least 8GB of RAM and dozens of GB of disk space!):
+
+    $> docker run -it -v `pwd`:/home/ubuntu quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 /bin/bash
+
+You'll be dropped into a bash shell which works just like the Linux environments
+you normally work in.  I'll come back to what `-v` is doing in a bit.
+The goal now is to exercise the tool and make sure it works
+as you expect.  BAMStats is a very simple tool and generates some reports and
+statistics for a BAM file.  Let's run it on some test data from the 1000 Genomes
+project:
+
+    # this is inside the running Docker container
+    $> cd /home/ubuntu
+    $> wget ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/data/NA12878/alignment/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam
+    $> /usr/local/bin/bamstats 4 NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam
+
+What's really going on here?  The `bamstats` command above is a simple script I wrote
+to make it easier to call BAMStats.  This is what I used the `COPY` command to move
+into the Docker image via the Dockerfile.  Here's the script's contents:
+
+```
+#!/bin/bash
+set -euf -o pipefail
+
+java -Xmx$1g -jar /opt/BAMStats-1.25/BAMStats-1.25.jar -i $2 -o bamstats_report.html -v html
+zip -r bamstats_report.zip bamstats_report.html bamstats_report.html.data
+rm -rf bamstats_report.html bamstats_report.html.data
+```
+
+You can see it just executes the BAMStats jar, passing in the GB of memory and the BAM
+file while collecting the output HTML report as a zip file followed by cleanup.
+
+LEFT OFF HERE: output 
 
 ## Quay.io
 
