@@ -96,7 +96,7 @@ dependencies of BAMStats along with the executable itself.
 
 Here's my sample [Dockerfile](https://github.com/briandoconnor/dockstore-tool-bamstats/blob/develop/Dockerfile):
 
-```
+```Dockerfile
 #############################################################
 # Dockerfile to build a sample tool container for BAMStats
 #############################################################
