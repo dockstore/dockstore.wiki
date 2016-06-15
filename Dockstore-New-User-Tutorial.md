@@ -131,18 +131,18 @@ about the details of Dockerfile and its syntax.  An excellent resource is the
 Docker website itself, including the [Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
 webpage.  I'll highlight some sections below:
 
-```
+```Dockerfile
 FROM ubuntu:14.04
 ```
 
 This uses the ubuntu 14.04 base distribution.
 
-```
+```Dockerfile
 MAINTAINER Brian O'Connor <briandoconnor@gmail.com>
 ```
 You should include your name and contact information.
 
-```
+```Dockerfile
 USER root
 RUN apt-get -m update && apt-get install -y wget unzip openjdk-7-jre zip
 RUN wget -q http://downloads.sourceforge.net/project/bamstats/BAMStats-1.25.zip
@@ -156,7 +156,7 @@ This switches to the `root` user to perform software installs. It downloads
 BAMStats, unzips it, and installs it in the correct location, here it's
 `/usr/local/bin`.  Finally, this is made runnable by all users.
 
-```
+```Dockerfile
 USER ubuntu
 
 # by default /bin/bash is executed
