@@ -167,15 +167,44 @@ command for this Docker image is set to `/bin/bash` which is a typical default.
 
 # Building Docker Images
 
+Now that you've created the `Dockerfile` the next step is to build the image.
+The docker command line is used for this:
+
+    docker build -t quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 .
+
+The `.` is the path to the location of the Dockerfile, which is in the same directory here.
+The `-t` parameter is the "tag" that this Docker image will be called locally
+when it's cached on your host.  A few things to point out, the `quay.io` part
+of the tag typically denotes that this was built on Quay.io (which we will see in
+the next section).  I'm manually specifying this tag so it will match the quay.io
+built version.  This allows me to build and test locally then, eventually,
+switch over to the quay.io-built version.  The next part of the tag,
+`briandoconnor/dockstore-tool-bamstats`, denotes the name of the tool which
+is derived from the organization and repository name on GitHub.  Finally `1.25-3`
+denotes a version string, typically you want to sync that with releases on GitHub.
+
+![Release in Github](release.png)
+
+Really, you could use whatever you want for the tag but, practically, you want
+this to match what Quay will use so that's what I'm doing here.
+The tool should build normally and should exit without errors.  Check that
+the tool is now in your local Docker image cache:
+
+    docker images | grep bamstats  
+
 ## Locally
 
 ## Quay.io
+
+# Testing the Docker Image
 
 # Tool Descriptor
 
 # Testing Locally
 
 # Registering on Dockstore
+
+# Sharing the Tool
 
 # Using Other Tools from Dockstore
 
