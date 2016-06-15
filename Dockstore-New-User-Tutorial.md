@@ -73,7 +73,51 @@ that has all your tools, reference files, configs, etc installed in it.  Next
 the source repository will contain a `Dockstore.cwl` (or `Dockstore.wdl`) that
 describes the tool installed inside the Docker image and how to execute it.
 
+For this tutorial I'm going to use my own personal git repository located at:
+
+    https://github.com/briandoconnor/dockstore-tool-bamstats
+
+This will be used to create a Docker-based version of the [bamstats](http://bamstats.sourceforge.net/) command,
+a simple tool that provides statistics on [BAM](https://samtools.github.io/hts-specs/SAMv1.pdf) files.
+
+The process of creating a git repository on github is beyond the scope of this
+tutorial but details directions can be found on [GitHub's help page](https://help.github.com/).
+
+You can follow along on this tutorial by "forking" my repository above into your own
+GitHub account.  Or you can create your own git repository for another tool that you want
+to share on Dockstore.
+
 # Creating a Dockerfile
+
+With a repository established in GitHub, the next step is to create the Docker image
+with BAMStats correctly installed.  You need to create a `Dockerfile`, this contains
+the instructions necessary for creating a Docker image that contains all the
+dependencies of BAMStats along with the executable itself.
+
+Here's my sample [Dockerfile](https://github.com/briandoconnor/dockstore-tool-bamstats/blob/develop/Dockerfile):
+
+```
+#############################################################
+# Dockerfile to build a sample tool container for BAMStats
+#############################################################
+
+# Set the base image to SeqWare
+FROM ubuntu:14.04
+
+# File Author / Maintainer
+MAINTAINER Brian O'Connor <briandoconnor@gmail.com>
+# Setup packages
+USER root
+RUN apt-get -m update && apt-get install -y wget unzip openjdk-7-jre zip
+# get the tool
+RUN wget -q http://downloads.sourceforge.net/project/bamstats/BAMStats-1.25.zip
+RUN unzip BAMStats-1.25.zip && \
+    rm BAMStats-1.25.zip && \
+    mv BAMStats-1.25 /opt/
+COPY bin/bamstats /usr/local/bin/
+RUN chmod a+x /usr/local/bin/bamstats
+CMD ["/bin/bash"]
+```
 
 # Building Docker Images
 
