@@ -1,1 +1,2 @@
-Welcome to the dockstore wiki!
+Welcome to the Dockstore wiki!
+
