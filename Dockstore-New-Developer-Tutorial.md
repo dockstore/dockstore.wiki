@@ -621,18 +621,69 @@ And reproduced here below:
 
 This includes several useful items:
 
+* sample command usage and documentation
+* author information
+* links to GitHub and Quay
+* sharing links to email, tweet, etc
+* a discussion comments section
+* details about the versions of the tool available (click "Versions" tab)
+* the Dockerfile (click "Dockerfile" tab)
+* the CWL descriptor (click the "Descriptor" tab)
+
+The last item gives users information on all the parameterization for this tool and the expected outputs.
+
 # Using Other Tools from Dockstore
 
-# General Tips
+Almost all tools on Dockstore follow the same model as BAMStats.  They are docker-based, described with CWL (or in some cases WDL),
+and they can be run via the `dockstore` command line interface.  Typically, the way one runs the tool follows the pattern shown for BAMStats:
 
-* sudo and the docker command, make sure you set up Docker so you don't need sudo
-* try to use the default user in the container e.g. `ubuntu` when using Ubuntu
-* cwd and the Dockstore CLI, it uses it for datastore so if you're processing large files make sure this partition is large. Also cwd where the script runs is here as well.
+```
+# fetch CWL
+$> dockstore tool cwl --entry quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 > Dockstore.cwl
+# make a runtime JSON template and edit it (or use the content of sample_configs.json in this git repo)
+$> dockstore tool convert cwl2json --cwl Dockstore.cwl > Dockstore.json
+# run it locally with the Dockstore CLI
+$> dockstore tool launch --entry quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 \
+    --json Dockstore.json
+```
 
-# Advanced Tips
+Since CWL and Docker are both standards, the latter wildly successfully and the former gaining adoption in the genomics community, we
+expect other tools and systems will be available that will directly use tools available via Dockstore.  Commercial platforms,
+such as Seven Bridges and DNAStack, are very exciting for us since it would open up Dockstore-based tools to a large audience and platforms
+capable of running large-scale analysis.
 
-* Docker image with multiple tools
-* repositories with multiple CWL files
-* non-standard file paths
+# Tips & Tricks
+
+This tutorial was quite long and involved but, hopefully, the final outcome is simple and desirable to use.  That being said,
+we only scratched the surface and there are many issues to explore still, in particular when wrapping more complex tools.
+
+I've organized some of the most important tips we've learned in working with Docker in the [PCAWG](http://dcc.icgc.org/pcawg) project which
+saw the use of many different Docker-based tools and workflows.
+
+## Docker Tips
+
+* sudo and the docker command, make sure you set up Docker command on your system so you don't need sudo
+* don't use sudo inside your Docker-based tools/scripts
+* try to use the default user in the container e.g. `USER ubuntu` when using Ubuntu
+* try to not run as `USER root` inside your container (it can make outputs unreadable)
+* don't call Docker-inside-Docker (it's possible but causes Docker client/server issues)
+* don't depend on changes to `hostname` or `/etc/hosts`, Docker will interfere with this
+* don't design your Docker container to take directories filled with files as inputs, be explicit about input and output files
+* keep your Docker images small
+
+## CWL & Dockstore CLI Tips
+
+* the Dockstore CLI uses `./datastore` for temp files so if you're processing large files make sure this partition hosting the current directory is large.
+* you need to "collect" output from your tools/workflows inside docker and drop them into the current working directory in order for CWL to "find" them and pull them back outside of the container
+* related to this, it's often times easiest to write a simple wrapper script that maps the command line arguments specified by CWL to however your tool expects to be parameterized. This script can handle moving output to the current working directory and renaming if need be
+* genomics workflows work with large data files, this can have a few ramifications:
+    * do not "package" large data reference files in your Docker image.  Instead, treat them as "inputs" so they can be stagged outside and mounted into the running container
+    * the `$TMPDIR` variable can be used as a scratch space inside your container.  Make sure your host running Docker has sufficient scratch space for processing your genomics data.
+
+## Advanced Tips
+
+* you can use a single Docker image with multiple tools, each of them registered via a different CWL
+* you can use a Git repository with multiple CWL files
+* related to the two above, you can use non-standard file paths if you customize your registrations in the Version tap of Dockstore
 * WDL files, we talked about CWL but WDL works too
-* workflows
+* workflows can be registered in Dockstore but were outside the scope of this tutorial. Since it doesn't involve Docker, this is considerably easier/simplier than what we focused on above
