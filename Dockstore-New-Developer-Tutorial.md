@@ -339,12 +339,14 @@ inputs:
   - id: "#bam_input"
     type: File
     description: "The BAM file used as input, it must be sorted."
+    format: "http://edamontology.org/format_2572"
     inputBinding:
       position: 2
 
 outputs:
   - id: "#bamstats_report"
     type: File
+    format: "http://edamontology.org/format_3615"
     outputBinding:
       glob: bamstats_report.zip
     description: "A zip file that contains the HTML report and various graphics."
@@ -409,6 +411,7 @@ inputs:
   - id: "#bam_input"
     type: File
     description: "The BAM file used as input, it must be sorted."
+    format: "http://edamontology.org/format_2572"
     inputBinding:
       position: 2
 ```
@@ -417,10 +420,13 @@ This is one of the items from the inputs section.  Notice a few things, first, t
 Also, you can control the position of the variable, it can have a type (int or File here), and, for tools that require a prefix (`--prefix`) before a
 parameter you can use the `prefix` key:value in the inputBindings section.
 
+Also, I'm using the `format` field to specify a file format via the [EDAM](http://bioportal.bioontology.org/ontologies/EDAM) ontology.
+
 ```
 outputs:
   - id: "#bamstats_report"
     type: File
+    format: "http://edamontology.org/format_3615"
     outputBinding:
       glob: bamstats_report.zip
     description: "A zip file that contains the HTML report and various graphics."
