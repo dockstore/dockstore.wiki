@@ -31,6 +31,7 @@ This tutorial assumes you are using a Linux host running Ubuntu 14.04 and have t
 
 * [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Docker](https://docs.docker.com/engine/installation/)
+* [cwltool](https://github.com/ga4gh/dockstore/blob/develop/README.md): this README has information on how to pip install cwltool
 * [Dockstore CLI](https://dockstore.org): you will be prompted to download this when you register  
 
 To check to see if things are configured correctly open a terminal and execute
@@ -45,6 +46,9 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.91-b14, mixed mode)
 
 $> docker --version
 Docker version 1.11.1, build 5604cbe
+
+$> cwltool --version
+/usr/local/bin/cwltool 1.0.20160316150250
 
 $> dockstore --version
 Dockstore version 0.4-beta.1
@@ -209,12 +213,16 @@ Check that the tool is now in your local Docker image cache:
     $> docker images | grep bamstats  
     quay.io/briandoconnor/dockstore-tool-bamstats   1.25-3  01a7ccf55063   2 minutes ago   538.3 MB
 
-## Locally
+Great! This looks fine!
+
+# Testing the Docker Image Locally
 
 OK, so you've built the image.  Now what?!  
 
 The next step will be to test the tool directly via Docker to ensure that
-your `Dockerfile` is valid and correctly installed the tool.  Here I'm executing
+your `Dockerfile` is valid and correctly installed the tool.  If you were developing
+a new tool there might be multiple rounds of `docker build`, followed by tesing with
+`docker run` before you get your Dockerfile right.  Here I'm executing
 the Docker image, launching it as a container (make sure you launch on a host with
 at least 8GB of RAM and dozens of GB of disk space!):
 
@@ -259,16 +267,97 @@ to see what type of reports are created by this tool. For example, here's a snip
 
 ![Sample report](report.png)
 
-At this point we have validated that the Docker image is good, the BAMStats tool
-works as expected
+At this point we have validated that the Docker image is good and the BAMStats tool
+works as expected.  The next step is to describe how to call the BAMStats tool using the
+[Common Workflow Language](http://www.commonwl.org/).  This is a human- and machine-readible
+format that describes how tools can be called inside a Docker image.
 
-## Quay.io
+Here's the `Dockstore.cwl` for BAMStats tool:
 
-# Testing the Docker Image
+```
+#!/usr/bin/env cwl-runner
+
+class: CommandLineTool
+id: "BAMStats"
+label: "BAMStats tool"
+description: |
+    A Docker container for the BAMStats command. See the [BAMStats](http://bamstats.sourceforge.net/) website for more information.
+    ```
+    Usage:
+    # fetch CWL
+    $> dockstore cwl --entry quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 > Dockstore.cwl
+    # make a runtime JSON template and edit it (or use the content of sample_configs.json in this git repo)
+    $> dockstore convert cwl2json --cwl Dockstore.cwl > Dockstore.json
+    # run it locally with the Dockstore CLI
+    $> dockstore launch --entry quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 \
+        --json Dockstore.json
+    ```
+
+dct:creator:
+  "@id": "http://orcid.org/0000-0002-7681-6415"
+  foaf:name: Brian O'Connor
+  foaf:mbox: "mailto:briandoconnor@gmail.com"
+
+requirements:
+  - class: DockerRequirement
+    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-2"
+  - { import: node-engine.cwl }
+
+hints:
+  - class: ResourceRequirement
+    coresMin: 1
+    ramMin: 4092
+    outdirMin: 512000
+    description: "the process requires at least 4G of RAM"
+
+inputs:
+  - id: "#mem_gb"
+    type: int
+    default: 4
+    description: "The memory, in GB, for the reporting tool"
+    inputBinding:
+      position: 1
+
+  - id: "#bam_input"
+    type: File
+    description: "The BAM file used as input, it must be sorted."
+    inputBinding:
+      position: 2
+
+outputs:
+  - id: "#bamstats_report"
+    type: File
+    outputBinding:
+      glob: bamstats_report.zip
+    description: "A zip file that contains the HTML report and various graphics."
+
+baseCommand: ["bash", "/usr/local/bin/bamstats"]
+```  
 
 # Tool Descriptor
 
 # Testing Locally
+
+
+# Releasing on GitHub
+
+Releasing will tag your GitHub repository with a version tag so you always can get back to
+this particular release.  I'm going to use the tag `1.25-3` which you can see
+
+# Building on Quay.io
+
+Now that you've perfected the `Dockerfile`, have built the image on your local host,
+and have tested running the Docker container and tool packaged inside and have
+released this version on GitHub, it's time to
+push the image to a place where others can use it.  For this you can use DockerHub but
+we prefer [Quay.io](http://quay.io) since it integrates really nicely with Dockstore.
+
+You can manually `docker push` the image you have already built but the most reliable
+and transparent thing you can do is link your GitHub repository (and the Dockerfile contained
+within) to Quay.io.  This will cause Quay to automatically build the Docker image every
+time there is a change.
+
+
 
 # Registering on Dockstore
 
