@@ -203,7 +203,7 @@ ramifications of this will come up in the Quay section below.
 ![Release in Github](previous_release.png)
 
 Really, you could use whatever you want for the tag but, practically, you want
-this to match what Quay will use so that's what I'm doing here.
+this to match what Quay will use, aka your next release, so that's what I'm doing here.
 The tool should build normally and should exit without errors.  You should see
 something like:
 
