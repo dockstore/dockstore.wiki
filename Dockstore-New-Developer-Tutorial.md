@@ -164,6 +164,13 @@ This switches to the `root` user to perform software installs. It downloads
 BAMStats, unzips it, and installs it in the correct location, here it's
 `/opt`.
 
+This is why Docker is so powerful.  On HPC systems the above process might take days or
+weeks of working with a sys admin to install dependencies on all compute nodes.  Here
+I can control and install whatever I like inside my Docker image, correctly configuring
+the environment for my tool and avoiding the time to setup these dependencies in
+the places I want to run.  This greatly simplifies the install process for other users
+that you share your tool with as well.
+
 ```Dockerfile
 COPY bin/bamstats /usr/local/bin/
 RUN chmod a+x /usr/local/bin/bamstats
