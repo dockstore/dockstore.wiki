@@ -272,6 +272,13 @@ to see what type of reports are created by this tool. For example, here's a snip
 
 ![Sample report](report.png)
 
+# You Could Stop Here!
+
+At this point you have a working Docker image.  You could use the `docker push` command to send that
+to Quay or DockerHub and share with others.  However, what you loose is a standardized way to describe
+how to run your tool.  That's what the CWL descriptor and Dockstore provide.  We think it's valuable
+and there's an increasing number of tools designed to work with CWL so there are benefits to not just stopping here.
+
 # CWL Tool Descriptor
 
 At this point we have validated that the Docker image is good and the BAMStats tool
@@ -307,7 +314,7 @@ dct:creator:
 
 requirements:
   - class: DockerRequirement
-    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-2"
+    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3"
   - { import: node-engine.cwl }
 
 hints:
@@ -370,7 +377,7 @@ person that registers the tool since that is likely to be the primary contact wh
 ```
 requirements:
   - class: DockerRequirement
-    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-2"
+    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3"
 ```
 
 This section links the Docker image used to this CWL.  Notice it's exactly the same as the `-t` you used when building your image.
@@ -421,14 +428,110 @@ location you specify in your parameter JSON file.  We'll walk though an example 
 # Testing Locally
 
 So at this point you've created a Docker-based tool and have described how to call that tool using CWL.  Let's test running the BAMStats
-using the CWL tool and descriptor rather than just directly calling it via Docker.
+using the Dockstore command line and descriptor rather than just directly calling it via Docker.  This will test that the CWL
+correctly describes how to run your tool.
 
+First thing I'll do is create a completely local dataset and JSON parameterization file:
 
+```
+$> wget ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/data/NA12878/alignment/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam
+$> mv NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam /tmp/
+```
+
+This downloads to my current directory and then moves to `/tmp`.  I could choose another location, it really doesn't matter, but we
+need the full path when dealing with the parameter JSON file.  I'm using a sample I checked in already: `sample_configs.local.json`.
+
+```
+{
+  "bam_input": {
+        "class": "File",
+        "path": "/tmp/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam"
+    },
+    "bamstats_report": {
+        "class": "File",
+        "path": "/tmp/bamstats_report.zip"
+    }
+}
+```
+
+Tip: the Dockstore CLI can handle inputs at HTTPS, FTP, and S3 URLs but that's beyond the scope of this tutorial.
+
+You can see in the above I give the full path to the input under `bam_input` and full path to the output `bamstats_report`.
+
+At this point, let's run the tool with our local inputs and outputs via the JSON config file:
+
+```
+$> dockstore tool launch --entry Dockstore.cwl --local-entry --json sample_configs.local.json
+Creating directories for run of Dockstore launcher at: ./datastore//launcher-1e43745b-3127-4c56-8204-1e56abb81df2
+Provisioning your input files to your local machine
+Downloading: #bam_input from /tmp/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam into directory: /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/inputs/91155c9c-fd3b-4edf-871d-b31019ffa0f2
+Calling out to cwltool to run your tool
+cwltool stdout:
+	{
+	    "bamstats_report": {
+	        "size": 32012,
+	        "path": "/home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs/bamstats_report.zip",
+	        "checksum": "sha1$b3882afae65e54081727a2fef0d3b7bdb9aa22e6",
+	        "class": "File"
+	    }
+	}
+cwltool stderr:
+	/usr/local/bin/cwltool 1.0.20160316150250
+	[job 140138530869072] /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs/$ docker run -i --volume=/tmp/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam:/var/lib/cwl/job563598407_tmp/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam:ro --volume=/home/ubuntu/gitroot/dockstore-tool-bamstats/datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs:/var/spool/cwl:rw --volume=/tmp/tmpZ8IdIg:/tmp:rw --workdir=/var/spool/cwl --read-only=true --user=1000 --rm --env=TMPDIR=/tmp quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3 bash /usr/local/bin/bamstats 4 /var/lib/cwl/job563598407_tmp/NA12878.chrom20.ILLUMINA.bwa.CEU.low_coverage.20121211.bam
+	Total time: 12 seconds
+	  adding: bamstats_report.html (deflated 50%)
+	  adding: bamstats_report.html.data/ (stored 0%)
+	  adding: bamstats_report.html.data/20_Coverage_cumulativeHistogram.png (deflated 14%)
+	  adding: bamstats_report.html.data/20_Coverage_boxAndWhisker.png (deflated 12%)
+	  adding: bamstats_report.html.data/Coverage_boxAndWhisker.png (deflated 1%)
+	  adding: bamstats_report.html.data/20_Coverage_histogram.png (deflated 13%)
+	  adding: bamstats_report.html.data/20_Coverage.html (deflated 60%)
+	Final process status is success
+
+Saving copy of cwltool stdout to: /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs/.cwltool.stdout.txt
+Saving copy of cwltool stderr to: /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs/.cwltool.stderr.txt
+
+Provisioning your output files to their final destinations
+Uploading: #bamstats_report from /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-1e43745b-3127-4c56-8204-1e56abb81df2/outputs/bamstats_report.zip to : /tmp/bamstats_report.zip
+[##################################################] 100%
+```
+
+So that's a lot of information but you can see the process was a success.  We get output from the command we ran and also see the file being moved to
+the correct output location:
+
+```
+$> ls -lth /tmp/bamstats_report.zip
+-rw-rw-r-- 1 ubuntu ubuntu 32K Jun 16 02:14 /tmp/bamstats_report.zip
+```
+
+The output looks fine, just what we'd expect.
+
+Tip: you can use `--debug` to get much more information during this run, including the actual call to cwltool (which can be super helpful in debugging):
+
+```
+cwltool --non-strict --enable-net --outdir /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-08852137-71c1-4b75-b2fc-16ab7ca3243b/outputs/ /home/ubuntu/gitroot/dockstore-tool-bamstats/Dockstore.cwl /home/ubuntu/gitroot/dockstore-tool-bamstats/./datastore/launcher-08852137-71c1-4b75-b2fc-16ab7ca3243b/workflow_params.json
+```
+
+Tip: the `dockstore` CLI automatically create a `datastore` directory in the current working directory where you execute the command
+and uses it for inputs/outputs.  It can get quite large depending on the tool/inputs/outputs being used.  Plan accordingly e.g. execute
+the dockstore CLI in a directory located on a partition with sufficient storage.
 
 # Releasing on GitHub
 
+At this point we've successfully created our tool in Docker, tested it, written a CWL that describes how to run it, and tested
+running this via the Dockstore command line.  All of this work has been done locally, so if we encounter problems
+along the way its fast to perform debug cycles, fixing problems as we go.  At this point we're confident that the tool is ready to share with others
+and bug free.  It's time to release `1.25-3`
+
 Releasing will tag your GitHub repository with a version tag so you always can get back to
-this particular release.  I'm going to use the tag `1.25-3` which you can see
+this particular release.  I'm going to use the tag `1.25-3` which you can see referenced in my Docker image
+tag and also my CWL file.  GitHub makes it very easy to release:
+
+![Release](release.png)
+
+I click on "releases" in my GitHub project [page](https://github.com/briandoconnor/dockstore-tool-bamstats) and then follow the directions to create a new release. Simple as that!
+
+Tip: [HubFlow](https://datasift.github.io/gitflow/) is an excellent way to manage the lifecycle of releases on GitHub.  Take a look!
 
 # Building on Quay.io
 
@@ -462,5 +565,5 @@ time there is a change.
 * Docker image with multiple tools
 * repositories with multiple CWL files
 * non-standard file paths
-* WDL files
+* WDL files, we talked about CWL but WDL works too
 * workflows
