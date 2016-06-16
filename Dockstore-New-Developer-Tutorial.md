@@ -610,7 +610,16 @@ and `Dockerfile` in the root repo directory so this wasn't an issue.
 
 # Sharing the Tool
 
+This is the simple part.  Now that we've successfully registered the tool on Dockstore you can just send around a link, for example to the BAMStat tool I
+just registered:
 
+https://www.dockstore.org/containers/quay.io/briandoconnor/dockstore-tool-bamstats
+
+And reproduced here below:
+
+![bamstats](bamstats.png)
+
+This includes several useful items:
 
 # Using Other Tools from Dockstore
 
