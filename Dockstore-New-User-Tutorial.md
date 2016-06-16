@@ -255,7 +255,12 @@ above. The net effect is when you exit the Docker container you're left with a
 it shows you how files are retrieved from inside a Docker container.
 
 You can now unzip and examine the `bamstats_report.zip` file on your computer
-to see what type of reports are created by this tool.
+to see what type of reports are created by this tool. For example, here's a snippet:
+
+![Sample report](report.png)
+
+At this point we have validated that the Docker image is good, the BAMStats tool
+works as expected
 
 ## Quay.io
 
