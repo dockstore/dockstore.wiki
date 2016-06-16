@@ -543,10 +543,47 @@ we prefer [Quay.io](http://quay.io) since it integrates really nicely with Docks
 
 You can manually `docker push` the image you have already built but the most reliable
 and transparent thing you can do is link your GitHub repository (and the Dockerfile contained
-within) to Quay.io.  This will cause Quay to automatically build the Docker image every
+within) to Quay.  This will cause Quay to automatically build the Docker image every
 time there is a change.
 
+Log onto Quay now and setup a new repository (click the "+" icon).
 
+![New Quay Repo](quay_new_repo.png)
+
+You must match the name to what I was using previously, so in this case it's `briandoconnor` / `dockstore-tool-bamstats`.  Also, Dockstore will
+only work with `Public` repositories currently.
+Notice I'm selecting "Link to a GitHub Repository Push", this is because we want Quay to automatically build our Docker image
+every time we update the repository on GitHub.  Very slick!
+
+It will automatically prompt you to setup a "build trigger" after GitHub authenticates you.  Here I select the GitHub repo
+for `briandoconnor/dockstore-tool-bamstats`.
+
+![Build Trigger](build_trigger.png)
+
+It will then ask if there are particular branches you want to build, I typically just let it build everything:
+
+![Build Trigger](build_all.png)
+
+So every time you do a commit to your GitHub repo Quay automatially builds and tags a Docker image.  If this is overkill for you, consider
+setting up particular build trigger regular expressions at this step.
+
+It will then ask you where your Dockerfile is located.  Since the Dockerfile is in the root directory of this GitHub repo
+you can just click next:
+
+![Build Trigger](dockerfile.png)
+
+At this point you can confirm your settings and "Create Trigger" followed by "Run Trigger Now" to actually perform the build of the Docker images.
+
+![Build Trigger](run_trigger.png)
+
+Build it for `1.25-3` and any or all other branches.  Typically, I build for each release and develop aka latest are built next time I checkin on that
+branch.
+
+In my example I should see a `1.25-3` listed in the "tags" for this Quay Docker repository:
+
+![Build Tags](build_tags.png)
+
+And I do, so this Docker image has been built successfully by Quay and is ready for sharing with the community.
 
 # Registering on Dockstore
 
