@@ -23,7 +23,8 @@ You may alternatively (or additionally) sign up for accounts at the following:
 * [Bitbucket](https://bitbucket.org/)
 * [Dockerhub](https://hub.docker.com/)
 
-These aren't required since GitHub and Quay provide these same services.
+These aren't required since GitHub and Quay provide these same services. This tutorial will
+focus on GitHub and Quay.
 
 ## Development Environment Setup
 
@@ -256,6 +257,10 @@ rm -rf bamstats_report.html bamstats_report.html.data
 You can see it just executes the BAMStats jar, passing in the GB of memory and the BAM
 file while collecting the output HTML report as a zip file followed by cleanup.
 
+An important thing to note, notice how the output is written to whatever the current directory is.
+This is the correct directory to put your output in since the CWL tool described later assumes
+that outputs are all located in the current working directory that it executes your command in.
+
 The `-v` parameter used earlier is mounting the current working directory into
 `/home/ubuntu` which was the directory we worked in when running `/usr/local/bin/bamstats`
 above. The net effect is when you exit the Docker container you're left with a
@@ -266,6 +271,8 @@ You can now unzip and examine the `bamstats_report.zip` file on your computer
 to see what type of reports are created by this tool. For example, here's a snippet:
 
 ![Sample report](report.png)
+
+# CWL Tool Descriptor
 
 At this point we have validated that the Docker image is good and the BAMStats tool
 works as expected.  The next step is to describe how to call the BAMStats tool using the
@@ -334,9 +341,88 @@ outputs:
 baseCommand: ["bash", "/usr/local/bin/bamstats"]
 ```  
 
-# Tool Descriptor
+There's a lot going on here.  Let's break it down.  The CWL is actually recognized and parsed by Dockstore (when we register this later). By
+default it recognizes `Dockstore.cwl` but you can customize this if you need to.
+
+```
+class: CommandLineTool
+id: "BAMStats"
+label: "BAMStats tool"
+description: "A Docker container for the BAMStats command. See the BAMStats website for more information."
+```
+These items are recommended and the description is actually parsed and displayed in the Dockstore page. Here's an example:
+
+![Entry](entry.png)
+
+In the code above you can see how to have an extended description which is quite useful.
+
+```
+dct:creator:
+  "@id": "http://orcid.org/0000-0002-7681-6415"
+  foaf:name: Brian O'Connor
+  foaf:mbox: "mailto:briandoconnor@gmail.com"
+```
+
+This section includes the tool author referenced by Dockstore. It's open to your interpretation whether that is the personal
+that registers the tool, the person who made the Docker image, or the developer of the original tool.  I'm biased towards the
+person that registers the tool since that is likely to be the primary contact when asking questions about how the tool was setup.
+
+```
+requirements:
+  - class: DockerRequirement
+    dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-2"
+```
+
+This section links the Docker image used to this CWL.  Notice it's exactly the same as the `-t` you used when building your image.
+
+```
+hints:
+  - class: ResourceRequirement
+    coresMin: 1
+    ramMin: 4092
+    outdirMin: 512000
+    description: "the process requires at least 4G of RAM"
+```
+
+This may or may not be honoured by the tool calling this CWL but at least it gives you a place to declare computational requirements.
+
+```
+inputs:
+  - id: "#mem_gb"
+    type: int
+    default: 4
+    description: "The memory, in GB, for the reporting tool"
+    inputBinding:
+      position: 1
+
+  - id: "#bam_input"
+    type: File
+    description: "The BAM file used as input, it must be sorted."
+    inputBinding:
+      position: 2
+```
+
+This is one of the items from the inputs section.  Notice a few things, first, the `#bam_input` matches with `bam_input` in the sample parameterization JSON.
+Also, you can control the position of the variable, it can have a type (int or File here), and, for tools that require a prefix (`--prefix`) before a
+parameter you can use the `prefix` key:value in the inputBindings section.
+
+```
+outputs:
+  - id: "#bamstats_report"
+    type: File
+    outputBinding:
+      glob: bamstats_report.zip
+    description: "A zip file that contains the HTML report and various graphics."
+```
+Finally, the outputs section defines the output files.  In this case it says in the current working directory there will
+be a file called `bamstats_report.zip`.  When running this tool with CWL tools the file will be copied out of the container to a
+location you specify in your parameter JSON file.  We'll walk though an example in the next section.
 
 # Testing Locally
+
+So at this point you've created a Docker-based tool and have described how to call that tool using CWL.  Let's test running the BAMStats
+using the CWL tool and descriptor rather than just directly calling it via Docker.
+
 
 
 # Releasing on GitHub
@@ -369,6 +455,7 @@ time there is a change.
 
 * sudo and the docker command, make sure you set up Docker so you don't need sudo
 * try to use the default user in the container e.g. `ubuntu` when using Ubuntu
+* cwd and the Dockstore CLI, it uses it for datastore so if you're processing large files make sure this partition is large. Also cwd where the script runs is here as well.
 
 # Advanced Tips
 
