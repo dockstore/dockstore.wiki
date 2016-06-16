@@ -447,6 +447,12 @@ Finally, the outputs section defines the output files.  In this case it says in 
 be a file called `bamstats_report.zip`.  When running this tool with CWL tools the file will be copied out of the container to a
 location you specify in your parameter JSON file.  We'll walk though an example in the next section.
 
+Finally, the `baseCommand` is the actual command that will be executed, in this case it's the wrapper script I wrote for bamstats.
+
+```
+baseCommand: ["bash", "/usr/local/bin/bamstats"]
+```
+
 # Testing Locally
 
 So at this point you've created a Docker-based tool and have described how to call that tool using CWL.  Let's test running the BAMStats
