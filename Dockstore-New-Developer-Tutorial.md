@@ -200,7 +200,7 @@ In this case I'm working on release `1.25-3` so this is on a release branch.  Ho
 the most recent release via GitHub is the previous version `1.25-2`.  The
 ramifications of this will come up in the Quay section below.
 
-![Release in Github](release.png)
+![Release in Github](previous_release.png)
 
 Really, you could use whatever you want for the tag but, practically, you want
 this to match what Quay will use so that's what I'm doing here.
@@ -586,6 +586,9 @@ In my example I should see a `1.25-3` listed in the "tags" for this Quay Docker 
 And I do, so this Docker image has been built successfully by Quay and is ready for sharing with the community.
 
 # Registering on Dockstore
+
+So this is great, we've Docker-ized the BAMStats tool, described it with CWL, built and tested it locally, and hooked the GitHub repo up
+to Quay to have that service automatically build and host the Docker image.  The next step is to register it on Dockstore.
 
 # Sharing the Tool
 
