@@ -80,7 +80,7 @@ describes the tool installed inside the Docker image and how to execute it.
 
 For this tutorial I'm going to use my own personal git repository located at:
 
-    https://github.com/briandoconnor/dockstore-tool-bamstats
+https://github.com/briandoconnor/dockstore-tool-bamstats
 
 This will be used to create a Docker-based version of the [bamstats](http://bamstats.sourceforge.net/) command,
 a simple tool that provides statistics on [BAM](https://samtools.github.io/hts-specs/SAMv1.pdf) files.
