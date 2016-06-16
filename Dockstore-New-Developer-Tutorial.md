@@ -3,7 +3,7 @@
 This guide will walk you through a real example of adding a tool to the Dockstore and using it.
 I will also point our tips and tricks along the way to help you avoid common issues that
 make tools more difficult to use and less portable.
-A future tutorial will show you how to register a workflow (in CWL or WDL).
+A future tutorial will show you how to register a workflow (in [CWL](http://www.commonwl.org/draft-3/Workflow.html) or [WDL](https://github.com/broadinstitute/wdl)).
 
 # Prerequisites
 
@@ -298,6 +298,7 @@ Here's the `Dockstore.cwl` for BAMStats tool:
 class: CommandLineTool
 id: "BAMStats"
 label: "BAMStats tool"
+cwlVersion: cwl:draft-3
 description: |
     A Docker container for the BAMStats command. See the [BAMStats](http://bamstats.sourceforge.net/) website for more information.
     ```
@@ -319,7 +320,6 @@ dct:creator:
 requirements:
   - class: DockerRequirement
     dockerPull: "quay.io/briandoconnor/dockstore-tool-bamstats:1.25-3"
-  - { import: node-engine.cwl }
 
 hints:
   - class: ResourceRequirement
@@ -355,7 +355,8 @@ baseCommand: ["bash", "/usr/local/bin/bamstats"]
 ```  
 
 There's a lot going on here.  Let's break it down.  The CWL is actually recognized and parsed by Dockstore (when we register this later). By
-default it recognizes `Dockstore.cwl` but you can customize this if you need to.
+default it recognizes `Dockstore.cwl` but you can customize this if you need to.  One of the most important items below is the [CWL version](http://www.commonwl.org/draft-3/Workflow.html#CWLVersions), you should label your CWL with the version you are using so tools
+that can't run this version can error our appropriately.  
 
 ```
 class: CommandLineTool
