@@ -176,8 +176,12 @@ USER ubuntu
 # by default /bin/bash is executed
 CMD ["/bin/bash"]
 ```
-The user `ubuntu` is created and switchedt to in order to make file ownership easier and the default
+The user `ubuntu` is created and switched to in order to make file ownership easier and the default
 command for this Docker image is set to `/bin/bash` which is a typical default.  
+
+An important thing to note, this `Dockerfile` just really scratches the surface.  Take a look at
+[Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
+for a really terrific in-depth look at writing Dockerfiles.
 
 # Building Docker Images
 
