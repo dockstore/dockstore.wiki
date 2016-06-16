@@ -588,9 +588,29 @@ And I do, so this Docker image has been built successfully by Quay and is ready 
 # Registering on Dockstore
 
 So this is great, we've Docker-ized the BAMStats tool, described it with CWL, built and tested it locally, and hooked the GitHub repo up
-to Quay to have that service automatically build and host the Docker image.  The next step is to register it on Dockstore.
+to Quay to have that service automatically build and host the Docker image.  The next step is to register it on Dockstore to make finding
+and sharing this tool easier.
+
+Log into the Dockstore now using your GitHub account: https://dockstore.org
+
+Now click on "My Tools" in the upper-righ corner.
+
+Generally, you should hit the "Refresh All Tools" button to make sure Dockstore has examined your latest repositories on Quay.  Do this especially
+if you created a new repository like we did here.
+
+![Refresh](dockstore_refresh.png)
+
+Now select the `briandoconnor/dockstore-tool-bamstats` repository and click "Publish".  The tool is now listed on Dockstore!
+
+![Publish](publish.png)
+
+You can also click on the "Versions" tab and should notice `1.25-3` is present and Valid=Yes.  If any versions are invalid it is likely
+due to a path issue to the `Dockstore.cwl`, `Dockerfile`, or `Dockstore.wdl` (if used) files.  In BAMStats I used the default value of `Dockstore.cwl`
+and `Dockerfile` in the root repo directory so this wasn't an issue.
 
 # Sharing the Tool
+
+
 
 # Using Other Tools from Dockstore
 
