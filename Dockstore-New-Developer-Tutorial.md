@@ -722,6 +722,6 @@ saw the use of many different Docker-based tools and workflows.
 
 * you can use a single Docker image with multiple tools, each of them registered via a different CWL
 * you can use a Git repository with multiple CWL files
-* related to the two above, you can use non-standard file paths if you customize your registrations in the Version tap of Dockstore
+* related to the two above, you can use non-standard file paths if you customize your registrations in the Version tab of Dockstore
 * WDL files, we talked about CWL but WDL works too
 * workflows can be registered in Dockstore but were outside the scope of this tutorial. Since it doesn't involve Docker, this is considerably easier/simplier than what we focused on above
