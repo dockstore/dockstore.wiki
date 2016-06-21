@@ -373,6 +373,7 @@ that can't run this version can error our appropriately.
 class: CommandLineTool
 id: "BAMStats"
 label: "BAMStats tool"
+cwlVersion: cwl:draft-3
 description: "A Docker container for the BAMStats command. See the BAMStats website for more information."
 ```
 These items are recommended and the description is actually parsed and displayed in the Dockstore page. Here's an example:
