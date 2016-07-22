@@ -32,7 +32,7 @@ This tutorial assumes you are using a Linux host running Ubuntu 14.04 and have t
 
 * [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Docker](https://docs.docker.com/engine/installation/)
-* [cwltool](https://github.com/ga4gh/dockstore/blob/develop/README.md): this README has information on how to pip install cwltool, **you just need the `pip install ...` command from this guide, do not compile the Dockstore CLI, you will get that next**
+* cwltool: you need to pip install cwltool, with `pip install cwl-runner cwltool==1.0.20160316150250 schema-salad==1.7.20160316150109 avro==1.7.7`. 
 * [Dockstore CLI](https://dockstore.org): you will be prompted to download this when you register  
 
 To check to see if things are configured correctly open a terminal and execute
