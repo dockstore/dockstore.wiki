@@ -6,7 +6,7 @@ The tool needs to be validated for draft-3 compatibility before updating to CWL 
 
 1. Create a branch called `feature/draft-3` to test that the tool is a valid draft-3 tool. A number of our tools are either unmarked with a version (in this case add a line `cwlVersion: draft-3`) or are marked with draft-3 but were written before that version was finalized and thus are really draft-2 tools.   
 2. Modify the tool's .travis.yml in order to fix the version of cwltool that we are testing with. If there is no .travis.yml, add one based on [.travis.yml](https://github.com/CancerCollaboratory/dockstore-tool-linux-sort/blob/feature/draft-3/.travis.yml).
-3. Test the tool with the test.json (hopefully checked into the repo, if there is none, try the dockstore tool to generate one (`dockstore tool convert cwl2json  --cwl Dockstore.cwl`) and then fill it in with sample data). The command to test with is `cwltool --non-strict Dockstore.cwl test.json` which should also be in your Travis file. Note that this implies that valid test data is either checked into the repo so that it is available to test.json 
+3. Test the tool with the test.json (hopefully checked into the repo, if there is none, try the dockstore tool to generate one (`dockstore tool convert cwl2json  --cwl Dockstore.cwl`) and then fill it in with sample data). The command to test with is `cwltool --non-strict Dockstore.cwl test.json` which should also be in your Travis file. Note that this implies that valid test data is either checked into the repo so that it is available to test.json. If there is no test data, you may need to be creative in order to find small test data.
 4. After success, check that the tool can be launched with dockstore. Run `dockstore tool launch --entry Dockstore.cwl --local-entry --json test.json`.
 
 Additional tips: 
@@ -48,4 +48,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
+* https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
 
