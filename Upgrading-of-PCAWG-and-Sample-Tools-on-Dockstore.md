@@ -25,7 +25,7 @@ Next, we will be updating the tool to the CWL 1.0 standard.
 
 ## Finishing up
 
-1. After a successful build and test on both branches, mark the tool's README.md with the following information 
+1. After a successful build and test on both branches, mark the tool's README.md with the following information. Note the badges that conveniently link to quay.io and you can get versions of python tools with `pip list | grep 'setuptools\|schema\|cwl\|avro'` 
 
 ```
 This tool has been validated as a CWL draft-3 and v1.0 CommandLineTool. 
@@ -46,5 +46,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ## Tools that have been validated with CWL draft-3, CWL 1.0, and Dockstore. 
 
-
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
+* https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 
