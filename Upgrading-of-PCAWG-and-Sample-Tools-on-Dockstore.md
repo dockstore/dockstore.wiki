@@ -50,4 +50,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
+* https://github.com/CancerCollaboratory/dockstore-tool-bamstats
 
