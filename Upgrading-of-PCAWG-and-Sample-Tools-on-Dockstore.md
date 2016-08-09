@@ -12,6 +12,7 @@ The tool needs to be validated for draft-3 compatibility before updating to CWL 
 Additional tips: 
 * draft-2 tools will refer to files such as node-engine or ExpressionEngine, this is not necessary in a proper draft-3 tool. See [this](https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/commit/0fd8977d2bd8a78d2148d9aa840086ecd51271eb) for an example
 * The previous example also demonstrates that secondaryFiles and stdout binding changed
+* Some tools are based on the [examples](https://github.com/common-workflow-language/workflows/tree/master/tools). You may be able to find inspiration on bringing tools up to draft-3 in this repo 
 
 This completes validation with draft-3. Commit your work.
 
