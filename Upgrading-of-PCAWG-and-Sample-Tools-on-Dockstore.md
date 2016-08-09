@@ -52,4 +52,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
 * https://github.com/CancerCollaboratory/dockstore-tool-bamstats
 * https://github.com/CancerCollaboratory/dockstore-tool-liftover
+* https://github.com/CancerCollaboratory/dockstore-tool-bedgraph-bigwig
 
