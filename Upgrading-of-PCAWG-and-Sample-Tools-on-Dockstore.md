@@ -2,7 +2,7 @@ This guide summarizes observations on upgrading our example tools as listed on D
 
 ## Draft-3 Compatibility
 
-The tool needs to be validated for draft-3 compatibility before updating to CWL 1.0. This was, we both have a valid checkpoint and can cleanly upgrade to CWL 1.0. 
+The tool needs to be validated for draft-3 compatibility before updating to CWL 1.0. This way, we both have a valid checkpoint at draft-3 for backwards compatibility and can cleanly upgrade to CWL 1.0. 
 
 1. Create a branch called `feature/draft-3` to test that the tool is a valid draft-3 tool. A number of our tools are either unmarked with a version (in this case add a line `cwlVersion: draft-3`) or are marked with draft-3 but were written before that version was finalized and thus are really draft-2 tools.   
 2. Modify the tool's .travis.yml in order to fix the version of cwltool that we are testing with. If there is no .travis.yml, add one based on [.travis.yml](https://github.com/CancerCollaboratory/dockstore-tool-linux-sort/blob/feature/draft-3/.travis.yml).
