@@ -53,5 +53,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-bamstats
 * https://github.com/CancerCollaboratory/dockstore-tool-liftover
 * https://github.com/CancerCollaboratory/dockstore-tool-bedgraph-bigwig
-* https://github.com/CancerCollaboratory/dockstore-tool-bwa-aln ( needs https://github.com/ga4gh/dockstore/issues/364 for full functionality )
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-aln ( needs https://github.com/ga4gh/dockstore/issues/364 for Dockstore launcher functionality )
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-samse ( needs https://github.com/ga4gh/dockstore/issues/364 for Dockstore launcher functionality )
 
