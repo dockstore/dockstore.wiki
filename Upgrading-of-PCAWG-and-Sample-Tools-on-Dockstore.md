@@ -58,4 +58,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-index
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-view
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-sort
+* https://github.com/CancerCollaboratory/dockstore-tool-samtools-rmdup
 
