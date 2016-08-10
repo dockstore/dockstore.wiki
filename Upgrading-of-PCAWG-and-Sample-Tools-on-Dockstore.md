@@ -61,4 +61,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-rmdup
 * https://github.com/CancerCollaboratory/dockstore-tool-rnaseqc ( needs https://github.com/ga4gh/dockstore/issues/364 for Dockstore launcher functionality )
 * https://github.com/CancerCollaboratory/dockstore-tool-kallisto 
+* https://github.com/CancerCollaboratory/dockstore-tool-snpeff
 
