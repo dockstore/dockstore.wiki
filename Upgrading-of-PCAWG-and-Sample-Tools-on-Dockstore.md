@@ -88,7 +88,3 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ### Invalid
 * https://dockstore.org/containers/quay.io/briandoconnor/dockstore-tool-bamstats (needs to be unpublished)
-* https://dockstore.org/containers/quay.io/collaboratory/hello-world-workflow
-* https://dockstore.org/containers/quay.io/denis_yuen/s3cwl
-
-
