@@ -63,3 +63,32 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-kallisto 
 * https://github.com/CancerCollaboratory/dockstore-tool-snpeff
 
+## Remainder (To Test)
+
+### SAB Tools
+
+* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-diff
+* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-summary
+* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-filter
+
+### PCAWG (Pan-Cancer) Core Workflows
+
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
+* https://dockstore.org/containers/quay.io/pancancer/pcawg_delly_workflow
+* https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
+
+### Third-Party
+
+* https://dockstore.org/containers/quay.io/ljdursi/pcawg-merge-annotate
+* https://github.com/jeremiahsavage/awscli_docker
+* https://dockstore.org/containers/quay.io/mr_c/khmer
+
+
+### Invalid
+* https://dockstore.org/containers/quay.io/briandoconnor/dockstore-tool-bamstats (needs to be unpublished)
+* https://dockstore.org/containers/quay.io/collaboratory/hello-world-workflow
+* https://dockstore.org/containers/quay.io/denis_yuen/s3cwl
+
+
