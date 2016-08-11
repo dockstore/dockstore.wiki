@@ -67,9 +67,9 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ### SAB Tools
 
-* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-diff
-* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-summary
-* https://github.com/CancerCollaboratory/dockstore-tool-ubu-sam-filter
+* Completed first round
+* need to resolve issue 364
+* On release of Dockstore 1.0, merge and then tag all repos with draft-3 and cwl 1.0 releases
 
 ### PCAWG (Pan-Cancer) Core Workflows
 
