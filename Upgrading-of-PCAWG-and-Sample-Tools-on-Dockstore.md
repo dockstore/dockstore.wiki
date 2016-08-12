@@ -74,10 +74,12 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### PCAWG (Pan-Cancer) Core Workflows
 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
+  * also listed as https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
+  * awaiting https://github.com/ICGC-TCGA-PanCancer/Seqware-BWA-Workflow/pull/10
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
 * https://dockstore.org/containers/quay.io/pancancer/pcawg_delly_workflow
-* https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
+
 
 ### Third-Party
 
