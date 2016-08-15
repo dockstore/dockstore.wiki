@@ -47,6 +47,8 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ## Tools that have been validated with CWL draft-3, CWL 1.0, and Dockstore. 
 
+### SAB Tools
+
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
@@ -63,6 +65,9 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://github.com/CancerCollaboratory/dockstore-tool-kallisto 
 * https://github.com/CancerCollaboratory/dockstore-tool-snpeff
 
+### PCAWG (Pan-Cancer) Core Workflows
+* https://dockstore.org/containers/quay.io/pancancer/pcawg_delly_workflow
+
 ## Remainder (To Test)
 
 ### SAB Tools
@@ -78,7 +83,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
   * awaiting https://github.com/ICGC-TCGA-PanCancer/Seqware-BWA-Workflow/pull/10
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
-* https://dockstore.org/containers/quay.io/pancancer/pcawg_delly_workflow
 
 
 ### Third-Party
