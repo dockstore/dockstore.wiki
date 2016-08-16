@@ -79,7 +79,10 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### PCAWG (Pan-Cancer) Core Workflows
 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
+** difficult to test, requires confidential data from gnos
+** no current .travis.yml
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
+** 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
   * also listed as https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
   * runs as part of cwl1, but has issue with merged\_output\_bai
