@@ -78,11 +78,46 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ### PCAWG (Pan-Cancer) Core Workflows
 
-* https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
-  * also listed as https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
-  * awaiting https://github.com/ICGC-TCGA-PanCancer/Seqware-BWA-Workflow/pull/10
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
+  * also listed as https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
+  * runs as part of cwl1, but has issue with merged\_output\_bai
+
+```
+Seqware-BWA-Workflow$ git status
+On branch feature/cwl1
+Your branch is up-to-date with 'origin/feature/cwl1'.
+...
+Seqware-BWA-Workflow$ dockstore tool launch --entry Dockstore.cwl --local-entry --json Dockstore_cwl.json 
+Creating directories for run of Dockstore launcher at: ./datastore//launcher-61ecff82-5d33-46f6-a147-79a1e78f5142
+Provisioning your input files to your local machine
+Downloading: #reads from https://s3.amazonaws.com/oicr.workflow.bundles/released-bundles/synthetic_bam_for_GNOS_upload/hg19.chr22.5x.normal.bam into directory: /home/dyuen/dockstore_tools/Seqware-BWA-Workf
+low/./datastore/launcher-61ecff82-5d33-46f6-a147-79a1e78f5142/inputs/94d19553-c0e0-4989-aff7-1d5e85e85208
+...
+[2016/08/16 14:58:02] | Row #7 , Attempt #1 out of 6 : s50_upload2_14
+[2016/08/16 14:58:02] |         Submitting 8192M batch with: s50_upload2_14
+[2016/08/16 14:58:02] |         Running command: bash /datastore/oozie-cb45001b-36a0-4009-8e0f-0e45b3896928/generated-scripts/s50_upload2_14-runner.sh
+[2016/08/16 14:58:02] |         Workflow step succeeded: s50_upload2_14
+[2016/08/16 14:58:02] | Setting workflow-run status to completed for: 50
+[--plugin, io.seqware.pipeline.plugins.WorkflowWatcher, --, --workflow-run-accession, 50]
+Workflow run 50 is currently completed
+...
+/datastore/oozie-cb45001b-36a0-4009-8e0f-0e45b3896928/data/merged_output.unmapped.bam hg19.chr22.5x.normal.unmapped.bam
+RUNNING...
+ mv /datastore/oozie-cb45001b-36a0-4009-8e0f-0e45b3896928/data/merged_output.unmapped.bam /datastore/hg19.chr22.5x.normal.unmapped.bam 
+
+Error while running job: Error collecting output for parameter 'merged_output_bai': glob patterns must not start with '/'
+[job Dockstore.cwl] completed permanentFail
+Final process status is permanentFail
+Workflow error, try again with --debug for more information:
+  Process status is ['permanentFail']
+
+stdout : 
+java.lang.RuntimeException: problems running command: cwltool --enable-dev --non-strict --enable-net --outdir /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/./datastore/launcher-61ecff82-5d33-46f6-a147-7
+9a1e78f5142/outputs/ --tmpdir-prefix /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/./datastore/launcher-61ecff82-5d33-46f6-a147-79a1e78f5142/working/ /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/Doc
+kstore.cwl /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/./datastore/launcher-61ecff82-5d33-46f6-a147-79a1e78f5142/workflow_params.json
+```
 
 
 ### Third-Party
