@@ -126,8 +126,11 @@ kstore.cwl /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/./datastore/launcher
 ### Third-Party
 
 * https://dockstore.org/containers/quay.io/ljdursi/pcawg-merge-annotate
+** upgraded to CWL1, passed tests locally at https://github.com/denis-yuen/sga-annotate-docker/tree/feature/cwl1
 * https://github.com/jeremiahsavage/awscli_docker
+** not sure how to run
 * https://dockstore.org/containers/quay.io/mr_c/khmer
+** cannot find cwl files
 
 
 ### Invalid
