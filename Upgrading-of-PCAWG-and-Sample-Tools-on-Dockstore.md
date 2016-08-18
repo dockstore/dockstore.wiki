@@ -79,10 +79,10 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### PCAWG (Pan-Cancer) Core Workflows
 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
-** difficult to test, requires confidential data from gnos
-** no current .travis.yml
+  * difficult to test, requires confidential data from gnos
+  * no current .travis.yml
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
-** able to start running https://github.com/ICGC-TCGA-PanCancer/CGP-Somatic-Docker/tree/feature/cwl1 , did not finish with test data
+  * able to start running https://github.com/ICGC-TCGA-PanCancer/CGP-Somatic-Docker/tree/feature/cwl1 , did not finish with test data
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-bwa-mem-workflow
   * also listed as https://dockstore.org/containers/quay.io/collaboratory/seqware-bwa-workflow
   * runs as part of cwl1, but has issue with merged\_output\_bai
@@ -126,11 +126,11 @@ kstore.cwl /home/dyuen/dockstore_tools/Seqware-BWA-Workflow/./datastore/launcher
 ### Third-Party
 
 * https://dockstore.org/containers/quay.io/ljdursi/pcawg-merge-annotate
-** upgraded to CWL1, passed tests locally at https://github.com/denis-yuen/sga-annotate-docker/tree/feature/cwl1
+  * upgraded to CWL1, passed tests locally at https://github.com/denis-yuen/sga-annotate-docker/tree/feature/cwl1
 * https://github.com/jeremiahsavage/awscli_docker
-** not sure how to run
+  * not sure how to run
 * https://dockstore.org/containers/quay.io/mr_c/khmer
-** cannot find cwl files
+  * cannot find cwl files
 
 
 ### Invalid
