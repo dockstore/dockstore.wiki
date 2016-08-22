@@ -30,6 +30,7 @@ focus on GitHub and Quay.
 
 This tutorial assumes you are using a Linux host running Ubuntu 14.04 and have the following installed:
 
+* Python 2.7
 * [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Docker](https://docs.docker.com/engine/installation/)
 * cwltool: you need to pip install cwltool, with `pip install setuptools==24.0.3 && pip install cwl-runner cwltool==1.0.20160316150250 schema-salad==1.7.20160316150109 avro==1.7.7`. The Dockstore will direct you to do this when you register
