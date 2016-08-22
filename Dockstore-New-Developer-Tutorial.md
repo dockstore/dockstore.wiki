@@ -730,3 +730,46 @@ saw the use of many different Docker-based tools and workflows.
 * related to the two above, you can use non-standard file paths if you customize your registrations in the Version tab of Dockstore
 * WDL files, we talked about CWL but WDL works too
 * workflows can be registered in Dockstore but were outside the scope of this tutorial. Since it doesn't involve Docker, this is considerably easier/simplier than what we focused on above
+
+## Install Tips
+
+Here's a list of commands I used to install the various dependencies on a fresh Ubuntu 14.04 box:
+
+'''
+# directions for a fresh Ubuntu 14.04 VM
+# java setup
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+
+# docker setup, see https://docs.docker.com/engine/installation/linux/ubuntulinux/
+sudo apt-get install apt-transport-https ca-certificates
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+sudo vim /etc/apt/sources.list.d/docker.list
+sudo apt-get update
+sudo apt-get install docker-engine
+# make sure you follow directions to add ubuntu to docker group!!
+docker run hello-world
+
+# python/pip/cwltools setup
+sudo apt-get install python-pip
+sudo pip install setuptools==24.0.3
+sudo pip install cwl-runner cwltool==1.0.20160316150250 schema-salad==1.7.20160316150109 avro==1.7.7
+# WARNING! I had to install this too
+sudo pip install typing
+
+# dockstore CLI setup
+wget https://github.com/ga4gh/dockstore/releases/download/0.4-beta.4/dockstore
+sudo mv `pwd`/dockstore /usr/local/bin/
+sudo chmod a+x /usr/local/bin/dockstore
+mkdir ~/.dockstore
+vim ~/.dockstore/config
+
+# checkout the git repo which has the bamstats example
+sudo apt-get install git
+mkdir -p gitroot/briandoconnor/
+cd gitroot/briandoconnor/
+
+git clone https://github.com/briandoconnor/dockstore-tool-bamstats.git
+cd dockstore-tool-bamstats
+'''
