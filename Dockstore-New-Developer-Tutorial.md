@@ -735,7 +735,7 @@ saw the use of many different Docker-based tools and workflows.
 
 Here's a list of commands I used to install the various dependencies on a fresh Ubuntu 14.04 box:
 
-'''
+```
 # directions for a fresh Ubuntu 14.04 VM
 # java setup
 sudo add-apt-repository ppa:webupd8team/java
@@ -772,4 +772,4 @@ cd gitroot/briandoconnor/
 
 git clone https://github.com/briandoconnor/dockstore-tool-bamstats.git
 cd dockstore-tool-bamstats
-'''
+```
