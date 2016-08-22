@@ -35,6 +35,8 @@ This tutorial assumes you are using a Linux host running Ubuntu 14.04 and have t
 * cwltool: you need to pip install cwltool, with `pip install setuptools==24.0.3 && pip install cwl-runner cwltool==1.0.20160316150250 schema-salad==1.7.20160316150109 avro==1.7.7`. The Dockstore will direct you to do this when you register
 * [Dockstore CLI](https://dockstore.org): you will be prompted to download this when you register  
 
+The processes you use to install these really depends on the system your user.  See the bottom of this tutorial (Install Tips) for the specific commands I used on a fresh Ubuntu 14.04 VM.
+
 To check to see if things are configured correctly open a terminal and execute
 the following.  You should see very similar output.  If there are errors
 make sure you follow the setup instructions carefully:
