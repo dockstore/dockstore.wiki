@@ -35,5 +35,5 @@ Here's a tentative roadmap for mid 2016-mid 2017:
 * Backend-hosting 
     * Dockstore itself could be hosted in three Docker containers (at least DB, webservice, and front-end) both to allow developers to easily spin up environments for testing but also to facilitate a more controlled release to staging/production
 * User requests from GitHub
-* GitLab (source control)  support
-* Private repo support
+    * GitLab (source control)  support
+    * Private repo support
