@@ -21,6 +21,7 @@ So we need to think about how these repos work with Dockstore.  Ideally, these r
 
 * UCSC repo of Dockerfiles: https://github.com/BD2KGenomics/cgl-docker-lib
     * corresponding build Docker images: https://quay.io/organization/ucsc_cgl
+* https://hub.docker.com/u/scidap/
 
 ## Other Repositories
 
