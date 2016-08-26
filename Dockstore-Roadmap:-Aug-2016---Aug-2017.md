@@ -29,7 +29,7 @@ Here's a tentative roadmap for mid 2016-mid 2017:
 * Launch with…
     * Seven Bridges
     * DNAStack
-    * Consonance
+    * Consonance (AWS, OpenStack)
     * Maybe Galaxy?
 * Cross-site indexing (Shizhou’s project, I think there will be work to do on this)
 * Backend-hosting 
