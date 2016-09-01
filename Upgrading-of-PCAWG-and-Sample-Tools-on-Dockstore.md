@@ -94,6 +94,7 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 * https://dockstore.org/containers/quay.io/ljdursi/pcawg-merge-annotate
   * upgraded to CWL1, passed tests locally at https://github.com/denis-yuen/sga-annotate-docker/tree/feature/cwl1
+  * just need to give a pull request when we're ready
 * https://github.com/jeremiahsavage/awscli_docker
   * not sure how to run
 * https://dockstore.org/containers/quay.io/mr_c/khmer
