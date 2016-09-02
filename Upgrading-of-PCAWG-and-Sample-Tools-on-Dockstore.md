@@ -88,7 +88,9 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
   * no current .travis.yml
   * CWL file indicates that this is not compatible with Dockstore CLI anyway due to custom needed docker parameters
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
-  * able to start running https://github.com/ICGC-TCGA-PanCancer/CGP-Somatic-Docker/tree/feature/cwl1 , did not finish with test data, unknown cause
+  * Stuck on two bugs 
+  * https://github.com/ICGC-TCGA-PanCancer/CGP-Somatic-Docker/issues/4
+  * https://github.com/ICGC-TCGA-PanCancer/CGP-Somatic-Docker/issues/5
 
 ### Third-Party
 
