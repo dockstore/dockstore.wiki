@@ -73,7 +73,7 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
   * runs as part of cwl1, but has issue with merged\_output\_bai
   * now fixed with https://github.com/ICGC-TCGA-PanCancer/Seqware-BWA-Workflow/commit/92c79b204ca4c46a723196c7118155e00874936c 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
-  * Completed execution with one provided test case (test1.json and cwl 1.0). Could use some work to produce a draft-3 version
+  * Completed execution with one provided test case (test1.json+test2.json and cwl 1.0).
 
 ## Remainder (To Test)
 
