@@ -102,11 +102,12 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ## Procedure to prepare tools for final launch with Dockstore 1.0
 
 
-1. Modify docker pull instruction in cwl file to match version number that you wish to release with (for example, if the last valid release was 2.0.0 you may wish to use 2.0.0_cwl1.0 to indicate that this is the same release but validated for CWL 1.0). 
-2. Update the README.md that the tool was tested with Dockstore 1.0
+1. Pre-emptively modify docker pull instruction in cwl file to match version number that you wish to release with (for example, if the last valid release was 2.0.0 you may wish to use 2.0.0_cwl1.0 to indicate that this is the same release but validated for CWL 1.0). 
+2. If the Dockstore.cwl contains obsolete "launch-with" information, remove it and rely on generated Dockstore UI
 3. Create a github release (not a tag) and describe in the release notes and significant changes since the last version 
-4. Wait for quay.io to build and then refresh and publish on Dockstore 
-5. Run the tool using the instructions from the "Launch With" functionality and content from the test.json in the tool repo 
-6. On success, document the tool below
+4. Wait for quay.io to build and complete. Afterwards refresh and publish on Dockstore
+6. Pin the new version as the default version for the tool 
+7. Run the tool using the instructions from the "Launch With" functionality and content from the test.json in the tool repo 
+8. On success, document the tool below and update the README.md that the tool was tested with Dockstore 1.0
 
 ## Tools that have been released on Dockstore 1.0
