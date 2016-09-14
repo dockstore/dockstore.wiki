@@ -110,5 +110,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 7. Run the tool using the instructions from the "Launch With" functionality and content from the test.json in the tool repo 
 8. On success, document the tool below and update the README.md that the tool was tested with Dockstore 1.0
 9. If you see a branch for draft-3, go ahead and do the same for that branch. 
+10. Pull request and merge the branches into develop (or master, if only master exists) 
 
 ## Tools that have been released on Dockstore 1.0
