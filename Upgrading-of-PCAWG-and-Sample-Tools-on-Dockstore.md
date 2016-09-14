@@ -49,10 +49,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ### SAB Tools
 
-* https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
-* https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
-* https://github.com/CancerCollaboratory/dockstore-tool-bamstats
-* https://github.com/CancerCollaboratory/dockstore-tool-liftover
 * https://github.com/CancerCollaboratory/dockstore-tool-bedgraph-bigwig
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-aln
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-samse
@@ -114,6 +110,11 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### SAB Tools
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-index
+
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
+* https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
+* https://github.com/CancerCollaboratory/dockstore-tool-bamstats
+* https://github.com/CancerCollaboratory/dockstore-tool-liftover
 
 ### PCAWG (Pan-Cancer) Core Workflows
 
