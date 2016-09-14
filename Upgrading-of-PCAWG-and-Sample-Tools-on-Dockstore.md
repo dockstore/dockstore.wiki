@@ -109,5 +109,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 6. Pin the new version as the default version for the tool 
 7. Run the tool using the instructions from the "Launch With" functionality and content from the test.json in the tool repo 
 8. On success, document the tool below and update the README.md that the tool was tested with Dockstore 1.0
+9. If you see a branch for draft-3, go ahead and do the same for that branch. 
 
 ## Tools that have been released on Dockstore 1.0
