@@ -73,9 +73,7 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
   * now fixed with https://github.com/ICGC-TCGA-PanCancer/Seqware-BWA-Workflow/commit/92c79b204ca4c46a723196c7118155e00874936c 
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
   * Completed execution with one provided test case (test1.json+test2.json and cwl 1.0).
-* https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
-  * difficult to test, requires confidential data from gnos
-  * victory! (note that test data does not work, this requires real data)
+
 
 ## Remainder (To Test)
 
@@ -116,3 +114,9 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### SAB Tools
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-index
+
+### PCAWG (Pan-Cancer) Core Workflows
+
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
+  * difficult to test, requires confidential data from gnos
+  * victory! (note that test data does not work, this requires real data)
