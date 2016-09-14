@@ -50,7 +50,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### SAB Tools
 
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
-* https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
 * https://github.com/CancerCollaboratory/dockstore-tool-bamstats
 * https://github.com/CancerCollaboratory/dockstore-tool-liftover
@@ -113,3 +112,7 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 10. Pull request and merge the branches into develop (or master, if only master exists) 
 
 ## Tools that have been released on Dockstore 1.0
+
+### SAB Tools
+* https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
+* https://github.com/CancerCollaboratory/dockstore-tool-samtools-index
