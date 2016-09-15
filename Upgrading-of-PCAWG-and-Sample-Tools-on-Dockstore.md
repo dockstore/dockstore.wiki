@@ -49,16 +49,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 
 ### SAB Tools
 
-* https://github.com/CancerCollaboratory/dockstore-tool-bedgraph-bigwig
-* https://github.com/CancerCollaboratory/dockstore-tool-bwa-aln
-* https://github.com/CancerCollaboratory/dockstore-tool-bwa-samse
-* https://github.com/CancerCollaboratory/dockstore-tool-samtools-view
-* https://github.com/CancerCollaboratory/dockstore-tool-samtools-sort
-* https://github.com/CancerCollaboratory/dockstore-tool-samtools-rmdup
-* https://github.com/CancerCollaboratory/dockstore-tool-rnaseqc 
-* https://github.com/CancerCollaboratory/dockstore-tool-kallisto 
-* https://github.com/CancerCollaboratory/dockstore-tool-snpeff
-
 ### PCAWG (Pan-Cancer) Core Workflows
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
   * Completed execution with one provided test case (test1.json+test2.json and cwl 1.0).
@@ -103,11 +93,19 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### SAB Tools
 * https://github.com/CancerCollaboratory/dockstore-tool-linux-sort
 * https://github.com/CancerCollaboratory/dockstore-tool-samtools-index
-
 * https://github.com/CancerCollaboratory/dockstore-tool-bwa-mem/tree/develop
 * https://github.com/CancerCollaboratory/dockstore-tool-bedtools-genomecov
 * https://github.com/CancerCollaboratory/dockstore-tool-bamstats
 * https://github.com/CancerCollaboratory/dockstore-tool-liftover
+* https://github.com/CancerCollaboratory/dockstore-tool-bedgraph-bigwig
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-aln
+* https://github.com/CancerCollaboratory/dockstore-tool-bwa-samse
+* https://github.com/CancerCollaboratory/dockstore-tool-samtools-view
+* https://github.com/CancerCollaboratory/dockstore-tool-samtools-sort
+* https://github.com/CancerCollaboratory/dockstore-tool-samtools-rmdup
+* https://github.com/CancerCollaboratory/dockstore-tool-rnaseqc 
+* https://github.com/CancerCollaboratory/dockstore-tool-kallisto 
+* https://github.com/CancerCollaboratory/dockstore-tool-snpeff
 
 ### PCAWG (Pan-Cancer) Core Workflows
 * https://dockstore.org/containers/quay.io/pancancer/pcawg_delly_workflow
