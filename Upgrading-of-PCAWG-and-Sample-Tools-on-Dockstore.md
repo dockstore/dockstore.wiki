@@ -50,8 +50,6 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 ### SAB Tools
 
 ### PCAWG (Pan-Cancer) Core Workflows
-* https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
-  * Completed execution with one provided test case (test1.json+test2.json and cwl 1.0).
 
 
 ## Remainder (To Test)
@@ -115,3 +113,5 @@ See this tool for an example [dockstore-tool-bwa-mem](https://github.com/CancerC
 * https://dockstore.org/containers/quay.io/pancancer/pcawg-dkfz-workflow
   * difficult to test, requires confidential data from gnos
   * victory! (note that test data does not work, this requires real data)
+* https://dockstore.org/containers/quay.io/pancancer/pcawg-sanger-cgp-workflow
+  * Completed execution with one provided test case (test1.json+test2.json and cwl 1.0).
