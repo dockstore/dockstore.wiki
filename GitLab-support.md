@@ -5,24 +5,28 @@ This document is to be used to determine if it is possible to use GitLab as an a
 ## How popular is GitLab?
 From the [wiki page](https://en.wikipedia.org/wiki/GitLab) it seems that GitLab has become popular. It is used by over 100,000 organizations, including big names like CERN, NASA and Alibaba.
 
-I can't find any info on the number of active users, but will update here if I do.
+There are around 200,000 public projects.
 
 ## How extensive is the API for GitLab?
 The API can be found here.
 ### As a Git repository
 We need to be able to find all a users git repos, grab files from a git repo, and determine all tags/branches of a git repo (possibly more).
+
 Find all of a user's git repos:  
 - GET /projects/owned
 
 Grab a specific file from a repo: 
 - GET /projects/:id/repository/blobs/:sha
 
-Determine all tags:  
+Determine all tags/branches:  
 
 - GET /projects/:id/repository/tags  
 - GET /projects/:id/repository/branches
 
 ### As a Docker registry
+We need to be able to determine all entries for a user, source code repo for a given docker entry, and grab all build information. 
+
+Unfortunately builds are a lot more confusing in GitLab. (Will update after more research)
 
 ## Does it support third party OAuth and scoped access (Read-only)
 GitLab does support [OAUTH](https://docs.gitlab.com/ce/api/oauth2.html), which only has one level of scope (API). This means that if you grant an application access then it will be able to...
