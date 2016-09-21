@@ -34,3 +34,4 @@ It seems fairly easy to set up (redirect URL).
 
 
 ## How easy is it to work with their API
+Easy to work with, similar to Bitbucket.
