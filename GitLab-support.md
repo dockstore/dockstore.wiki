@@ -8,7 +8,7 @@ From the [wiki page](https://en.wikipedia.org/wiki/GitLab) it seems that GitLab 
 There are around 200,000 public projects.
 
 ## How extensive is the API for GitLab?
-The API can be found here.
+The API can be found [here](https://docs.gitlab.com/ce/api/).
 ### As a Git repository
 We need to be able to find all a users git repos, grab files from a git repo, and determine all tags/branches of a git repo (possibly more).
 
