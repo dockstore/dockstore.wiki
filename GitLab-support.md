@@ -3,7 +3,6 @@
 This document is to be used to determine if GitLab can be used as an alternative to:
 * Bitbucket and Github
 * Quay.io and DockerHub
-to determine if it is possible to use GitLab as an alternative to Github and Bitbucket for git source hosting, as well as an alternative to Quay and Dockerhub for Docker image hosting.
 
 ## How popular is GitLab?
 From the [wiki page](https://en.wikipedia.org/wiki/GitLab) it seems that GitLab has become popular. It is used by over 100,000 organizations, including big names like CERN, NASA and Alibaba.
