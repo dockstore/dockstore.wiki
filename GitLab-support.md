@@ -22,9 +22,12 @@ We need to be able to
     * GET /projects/:id/repository/branches
 
 ### As a Docker registry
-We need to be able to determine all entries for a user, source code repo for a given docker entry, and grab all build information. 
+We need to be able to 
+* determine all entries for a user
+* determine the source code repo for a given entry
+* grab all build information (Autobuilds)
 
-Unfortunately builds are a lot more confusing in GitLab. (Will update after more research)
+Unfortunately builds are a lot more confusing in GitLab, as the way GitLab interacts with Docker registry entries is not the same as how Quay.io interacts with them. The GitLab as a Docker registry is a fairly new feature, so I think that it is possible once GitLab matures some more that it will become a viable option.
 
 ## Does it support third party OAuth and scoped access (Read-only)
 GitLab does support [OAUTH](https://docs.gitlab.com/ce/api/oauth2.html), which only has one level of scope (API). This means that if you grant an application access then it will be able to...
