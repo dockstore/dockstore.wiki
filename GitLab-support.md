@@ -38,4 +38,4 @@ It seems fairly easy to set up, using a redirect URL and returning a token in JS
 Easy to work with, similar to Bitbucket.
 
 ## Conclusion
-It seems that it would be fairly easy (and useful) to add GitLab as an alternate source code repo. Unfortunately it seems to be a lot harder to use it as an alternate Docker registry. I recommend that we implement it at least as a source code repo.
+It seems that it would be fairly easy (and useful) to add GitLab as an alternate source code repo. Unfortunately it seems to be a lot harder to use it as an alternate Docker registry matching the level of Quay. I recommend that we implement it at least as a source code repo. If we do implement it as a Docker registry, we should have it similar to Dockerhub entries.
