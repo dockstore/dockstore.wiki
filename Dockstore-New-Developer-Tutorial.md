@@ -1,3 +1,7 @@
+# Deprecated 
+
+Please note, this wiki tutorial was moved to the main Dockstore.org site and has been updated.  See https://dockstore.org/docs/getting-started
+
 # Overview
 
 This guide will walk you through a real example of adding a tool to the Dockstore and using it.
