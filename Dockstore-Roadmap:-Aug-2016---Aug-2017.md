@@ -4,6 +4,9 @@ Here's a tentative roadmap for mid 2016-mid 2017:
     * https://github.com/ga4gh/dockstore/issues/357
     * https://github.com/ga4gh/dockstore/issues/355
     * https://github.com/ga4gh/dockstore/issues/354
+* expand content
+    * look at auto-population for content from a variety of sources
+* Cross-site indexing (Shizhou’s project, I think there will be work to do on this)
 * Easy launch-with (display a set of commands to naively launch tool on local desktop)
     * https://github.com/ga4gh/dockstore/issues/345
 * Testing JSON integrated into Dockstore UI 
@@ -31,9 +34,14 @@ Here's a tentative roadmap for mid 2016-mid 2017:
     * DNAStack
     * Consonance (AWS, OpenStack)
     * Maybe Galaxy?
-* Cross-site indexing (Shizhou’s project, I think there will be work to do on this)
 * Backend-hosting 
     * Dockstore itself could be hosted in three Docker containers (at least DB, webservice, and front-end) both to allow developers to easily spin up environments for testing but also to facilitate a more controlled release to staging/production
 * User requests from GitHub
     * GitLab (source control)  support
     * Private repo support
+* read/write GA4GH API support 
+* reference implementation (conformance testing)
+* simple registration wizard for tools on the Dockstore web site
+    * potential write API implementation
+    * we would probably automatically take care of setting up git/quay repos on the backend in a common account rather than a user acccount
+    * we could look at providing a UI in addition to or in place of an field for CWL/WDL
