@@ -51,7 +51,7 @@
 * organization-based display of tools/workflows on Dockstore
     * longer term, full facet search
 
-##Mid-2017 -- Mid-2018
+## Mid-2017 -- Mid-2018
 
 We have not yet ordered or prioritized these:
 
@@ -96,10 +96,10 @@ Notes on one year plan for Dockstore
     * cleaning out dead stuff, improving existing content, working with the community to onboard important workflows
     * "feature" workflows and tools that are important
 * users: 1) workflows/tool makers, 2) users or tools/workflows, 3) curators
-* Consonance... look at Funnel
-* what are the draws?
+* Consonance... look at shifting development to Funnel
+* what are the draws for Dockstore that we should focus on?
     * author side
         * testing, stats of usage, publication citations, tool is usable in more platforms, findable by more people (make Google integration better), help and docs for best practices with CWL/WDL, making it super simple for Toil, Nextflow publish to dockstore, possibly having an author tool for verifying output
     * user side
         * linking from publications to tools, ability to run in a lot of places and scale out, finding things in Dockstore easily, known good test data and previous pass runs (CI), possibly having an author tool for verifying output.
-    * publishers... working with them to require use of Dockstore
+    * publishers... working with them to suggest use of Dockstore?
