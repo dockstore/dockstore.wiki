@@ -1,4 +1,4 @@
-Here's a tentative roadmap for mid 2016-mid 2017:
+## Mid-2016 -- Mid-2017:
 
 * Validate PCAWG and third party tools with Dockstore CLI and CWL draft-3 + v1.0
     * https://github.com/ga4gh/dockstore/issues/357
@@ -50,3 +50,56 @@ Here's a tentative roadmap for mid 2016-mid 2017:
 * testing framework for tools on Dockstore via Jenkins
 * organization-based display of tools/workflows on Dockstore
     * longer term, full facet search
+
+##Mid-2017 -- Mid-2018
+
+We have not yet ordered or prioritized these:
+
+Notes on one year plan for Dockstore
+
+* commercial integrations:
+    * Seven Bridges: 1) Rabix Compose UI, 2) execute partner
+    * DNAnexus
+    * DNAstack
+    * Galaxy maybe via John C. and CWL support
+    * Docker Inc, Airflow, other systems
+* other types of workflows? Toil, Nextflow, etc
+* cloud integrations
+    * TES/WES... integrate support with Dockstore CLI
+    * AWS Batch or Azure Batch or Google Pipeline alternatively/in addition
+* other projects
+    * biocontainers
+    * bio.tools
+    * Bioshadock
+    * Biothings?
+    * Agora with FireCloud, funded to support TRS
+    * cwl example workflows and tools
+* feedback for cwltool and spec for CWL... compliance with Rabix etc.
+* cross site indexing of Dockstore content
+    * reach out to Singularity
+    * Galaxy Toolshed
+* installable Dockstore... both public/private, see Docker compose from Denis
+    * docker backends
+    * signed images
+* easier to use Dockstore
+    * GUI for "simple registration"
+    * registration... search repos... maybe something like a travis.yml
+    * searching for Dockstore
+    * file formats... the report card idea
+    * better support for "overriding" things like email
+    * maybe a "wizard" for registering new tools... hand holding for making docker etc.
+* automation of better testing
+    * automation of testing our user guides
+    * "TravisCI" for Dockstore?  Have to use something like with a curate
+* curation 
+    * approving things for testing
+    * cleaning out dead stuff, improving existing content, working with the community to onboard important workflows
+    * "feature" workflows and tools that are important
+* users: 1) workflows/tool makers, 2) users or tools/workflows, 3) curators
+* Consonance... look at Funnel
+* what are the draws?
+    * author side
+        * testing, stats of usage, publication citations, tool is usable in more platforms, findable by more people (make Google integration better), help and docs for best practices with CWL/WDL, making it super simple for Toil, Nextflow publish to dockstore, possibly having an author tool for verifying output
+    * user side
+        * linking from publications to tools, ability to run in a lot of places and scale out, finding things in Dockstore easily, known good test data and previous pass runs (CI), possibly having an author tool for verifying output.
+    * publishers... working with them to require use of Dockstore
