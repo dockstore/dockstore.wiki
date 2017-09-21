@@ -46,6 +46,7 @@
     * we would probably automatically take care of setting up git/quay repos on the backend in a common account rather than a user acccount
     * we could look at providing a UI in addition to or in place of an field for CWL/WDL
 * other supported services beyond Github/Quay
+  * singularity / singularity hub support?
 * star repos 
 * testing framework for tools on Dockstore via Jenkins
 * organization-based display of tools/workflows on Dockstore
