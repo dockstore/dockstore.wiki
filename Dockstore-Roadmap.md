@@ -89,6 +89,7 @@ Notes on one year plan for Dockstore
     * file formats... the report card idea
     * better support for "overriding" things like email
     * maybe a "wizard" for registering new tools... hand holding for making docker etc.
+    * providing a script to authors of tools/workflows that can be run and periodically freshens their Dockstore registered tools/workflows (pulling in the latest releases).  See if this can somehow be triggered automatically upon release in Github/Bitbucket/Gitlab.
 * automation of better testing
     * automation of testing our user guides
     * "TravisCI" for Dockstore?  Have to use something like with a curate
