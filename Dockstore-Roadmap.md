@@ -58,6 +58,7 @@ We have not yet ordered or prioritized these:
 
 Notes on one year plan for Dockstore
 
+* providing description templates in the workflow/tool on-boarding UI (overridden if provided in CWL) that encourage good descriptions i.e. version of tool, original author, packager, etc
 * commercial integrations:
     * Seven Bridges: 1) Rabix Compose UI, 2) execute partner
     * DNAnexus
