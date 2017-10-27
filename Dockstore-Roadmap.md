@@ -106,3 +106,4 @@ Notes on one year plan for Dockstore
     * user side
         * linking from publications to tools, ability to run in a lot of places and scale out, finding things in Dockstore easily, known good test data and previous pass runs (CI), possibly having an author tool for verifying output.
     * publishers... working with them to suggest use of Dockstore?
+
