@@ -1,4 +1,27 @@
-## Mid-2016 -- Mid-2017:
+## Current
+
+### 2018
+
+#### New Homepage
+The home page will be redesigned to better handle the needs of both new users that have just reached Dockstore and users that have logged into Dockstore before. New Featured Tool and Featured Organization pages will highlight groups of tools that can act as models for the community while new features will be provided to allow members of organizations to describe their organizations and the tools/workflows therein. 
+
+New landing pages will be created to facilitate the sharing of new specific tool versions while a the beginnings of a report card feature (created asynchronously or triggerable on demand) will be provided gently encouraging users to add content such as file formats or authorship to their tools.
+
+#### Launch With expansion
+Dockstore is looking at making it easier to launch-with more platforms. In particular, we’re looking at supporting a variety of platforms by supporting the Workflow Execution Service API (via the GA4Gh Cloud Workstream) which abstracts the process of submitting workflows. In particular, this may be a way of submitting jobs to Consonance at UCSC, JTracker on Cancer Collaboratory, and Funnel in a generic fashion.
+
+
+#### More content
+Dockstore is looking at ways to collaborate in order to encourage the creation of more content. In particular, at the creation of curation tools to make it easier for privileged users to modify content, forkable content/CLI tooling to encourage using existing tools and workflows as templates, and potential partnerships for the bulk import of content. 
+
+#### Other Priorities
+
+We also want to have a second Dockstore or a TRS deployment to demonstrate interoperability with other sites over TRS.
+Collaboration with the establishment of a Workflow CI is a high priority supported by a checker tool registration process in TRS+Dockstore. Private repo and group improvements allowing for support of the development process as opposed to publishing after a tool is created. Integration with academic publishers is also on our radar. 
+
+## Historical
+
+### Mid-2016 -- Mid-2017:
 
 * Validate PCAWG and third party tools with Dockstore CLI and CWL draft-3 + v1.0
     * https://github.com/ga4gh/dockstore/issues/357
@@ -52,7 +75,7 @@
 * organization-based display of tools/workflows on Dockstore
     * longer term, full facet search
 
-## Mid-2017 -- Mid-2018
+### Mid-2017 -- Mid-2018
 
 We have not yet ordered or prioritized these:
 
@@ -106,4 +129,6 @@ Notes on one year plan for Dockstore
     * user side
         * linking from publications to tools, ability to run in a lot of places and scale out, finding things in Dockstore easily, known good test data and previous pass runs (CI), possibly having an author tool for verifying output.
     * publishers... working with them to suggest use of Dockstore?
+
+
 
