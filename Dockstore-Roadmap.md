@@ -8,7 +8,7 @@ The home page will be redesigned to better handle the needs of both new users th
 New landing pages will be created to facilitate the sharing of new specific tool versions while a the beginnings of a report card feature (created asynchronously or triggerable on demand) will be provided gently encouraging users to add content such as file formats or authorship to their tools.
 
 #### Launch With expansion
-Dockstore is looking at making it easier to launch-with more platforms. In particular, we’re looking at supporting a variety of platforms by supporting the Workflow Execution Service API (via the GA4Gh Cloud Workstream) which abstracts the process of submitting workflows. In particular, this may be a way of submitting jobs to Consonance at UCSC, JTracker on Cancer Collaboratory, and Funnel in a generic fashion.
+Dockstore is looking at making it easier to launch-with more platforms. In particular, we’re looking at supporting a variety of platforms by supporting the Workflow Execution Service API (via the GA4GH Cloud Workstream) which abstracts the process of submitting workflows. In particular, this may be a way of submitting jobs to Consonance at UCSC, JTracker on Cancer Collaboratory, and Funnel in a generic fashion.
 
 
 #### More content
