@@ -23,11 +23,17 @@ First, you will want to determine whether your workflow is going to follow the [
 
 In the first model, you will register the [underlying workflow](https://dockstore.org/workflows/dockstore-testing%2Fdockstore-workflow-md5sum-unified) and then the [checker workflow](https://dockstore.org/workflows/dockstore-testing%2Fdockstore-workflow-md5sum-unified%2Fcwl_checker).
 
+[[images/image1.png]]
+[[images/image3.png]]
+
 In the second model, you will register the underlying tool by first building the Docker image on quay.io, and then [quick registering](http://docs.dockstore.org/docs/publisher-tutorials/getting-started-with-dockstore/#register-your-tool-in-dockstore) the tool. Then you will register the checker workflow as above. 
 
 ### WDL
 
 For WDL, we only provide an example of a [checker](https://dockstore.org/workflows/dockstore-testing%2Fdockstore-workflow-md5sum-unified%2Fwdl_checker) wrapping a ["real" workflow](https://dockstore.org/workflows/dockstore-testing%2Fdockstore-workflow-md5sum-unified%2Fwdl). 
+
+[[images/image4.png]]
+[[images/image5.png]]
 
 ### Finishing up
 
