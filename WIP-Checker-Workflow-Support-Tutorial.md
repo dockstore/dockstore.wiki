@@ -30,4 +30,6 @@ Once a checker workflow has been added, you can view it by going to the info tab
 WIP
 
 ## Input Parameter Files
-Each checker workflow version maps to a version from the parent entry.
+Currently by default if you register a checker workflow, it will use the same test parameter file paths as for the parent entry. This is not always the case. Sometimes you might want a checker workflow to have a different input parameter file. If this is the case then when registering a checker workflow you can override the default test parameter path.
+
+If you have already registered a checker workflow, then you can edit it like a normal workflow. This means that you can edit the default test parameter path from the info tab of the checker workflow. You can also individually edit each version of the checker workflow, just like with a normal workflow.
