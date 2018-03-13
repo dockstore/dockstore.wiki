@@ -46,9 +46,14 @@ For now we are interested in the add command.
 Placeholder - Show add command
 
 An example of this would be
-`dockstore checker add `
 
-## Input Parameter Files
-Currently by default if you register a checker workflow, it will use the same test parameter file paths as for the original entry. This is not always the case. Sometimes you might want a checker workflow to have a different input parameter file. If this is the case then when registering a checker workflow you can override the default test parameter path.
+`dockstore checker add --parent-path quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum.input`
 
-If you have already registered a checker workflow, then you can edit it like a normal workflow. This means that you can edit the default test parameter path from the info tab of the checker workflow. You can also individually edit each version of the checker workflow, just like with a normal workflow.
+Note that all parameters are required, except for the input-parameter-path.
+
+## Updating a checker workflow
+
+### From the UI
+Updating a checker workflow and associated versions can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
+
+### From the CLI
