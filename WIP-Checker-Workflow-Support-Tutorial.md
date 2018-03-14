@@ -47,13 +47,41 @@ Placeholder - Show add command
 
 An example of this would be
 
-`dockstore checker add --parent-path quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum.input`
+`dockstore checker add --entry quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum.input`
 
 Note that all parameters are required, except for the input-parameter-path.
+The descriptor type will default to 'cwl' if none is provided.
 
 ## Updating a checker workflow
 
 ### From the UI
 Updating a checker workflow and associated versions can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
+
+### From the CLI
+Updating a checker workflow can be done the same way as updating a normal workflow, though there are fewer options. The only difference is the command prefix takes the form...
+
+`dockstore checker update...`
+
+You can update the default test parameter path and the default descriptor path. Run `dockstore checker update --help` for more information.
+
+Placeholder - example CLI command
+
+Updating versions of a checker workflow is also quite similar to updating versions of a workflow. Again, the difference is in the prefix of the command and what options are available. The command prefix takes the form...
+
+`dockstore checker update_version...`
+
+You can update the descriptor path for the version. Run `dockstore checker update_version --help` for more information.
+
+## Adding/Removing test input parameter files
+
+### From the UI
+
+### From the CLI
+
+## Launching a checker workflow
+
+### From the CLI
+
+## Downloading all relevant for a checker workflow
 
 ### From the CLI
