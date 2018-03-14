@@ -18,6 +18,9 @@ Also like regular workflows a checker workflow can take input from an input para
 #### Output of checker workflow
 To ensure that a the output of a checker workflow can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
 
+#### Note on CLI usage
+For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow path.
+
 We also recommend producing the following two output files containing the stdout and stderr respectively:
 * log.stdout
 * log.stderr
@@ -64,7 +67,7 @@ Updating a checker workflow can be done the same way as updating a normal workfl
 
 You can update the default test parameter path and the default descriptor path. Run `dockstore checker update --help` for more information.
 
-Placeholder - example CLI command
+`dockstore checker update --default-descriptor-path /checker_workflow_wrapping_workflow.cwl`
 
 Updating versions of a checker workflow is also quite similar to updating versions of a workflow. Again, the difference is in the prefix of the command and what options are available. The command prefix takes the form...
 
@@ -72,16 +75,34 @@ Updating versions of a checker workflow is also quite similar to updating versio
 
 You can update the descriptor path for the version. Run `dockstore checker update_version --help` for more information.
 
+`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker`
+
 ## Adding/Removing test input parameter files
 
 ### From the UI
+Updating the test input parameter files associated with a checker workflow version can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
 
 ### From the CLI
+Like most commands, adding/removing test input parameter files to a checker workflow can be done in a similar fashion as with normal workflows.
+
+`dockstore checker test_parameter...`
+
+No functionality is lost for this command. Run `dockstore checker update_version --help` for more information.
+
+`dockstore checker test_parameter --entry quay.io/dockstore-testing/md5sum-checker --add /test-file.json`
 
 ## Launching a checker workflow
 
 ### From the CLI
 
+Placeholder - example CLI command
+
 ## Downloading all relevant for a checker workflow
+It can be useful to have all relevant files for a checker workflow locally. This can be done with the download feature.
 
 ### From the CLI
+The command for this is very simple. Again note that the entry is for the parent entry, and not the checker workflow.
+
+`dockstore checker download --entry quay.io/dockstore-testing/md5sum-checker`
+
+This will download all of the descriptor, secondary descriptor, and test parameter files in the correct directory structure.
