@@ -31,14 +31,14 @@ Currently checker workflows can only be added to existing original entries. You 
 ### From the UI
 To add a checker workflow, find your original entry in either my tools or my workflows. In the info tab, there is an option to add a checker workflow.
 
-Placeholder - Add a checker workflow from the info tab
+![Checker Workflow Add](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-add.png)
 
 When registering a checker workflow you need the following fields:
 * Default checker workflow path (path to main descriptor of the checker workflow)
 * Default test parameter file (if null will copy over from original entry)
 * Descriptor type (cwl or wdl)
 
-Placeholder - Register checker workflow
+![Checker Workflow Register](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-register.png)
 
 Once a checker workflow has been added, you can view it by going to the info tab of the original entry. Where there used to be an add button there is now view and delete buttons. View will take you to your checker workflow page, and delete will remove the associated checker workflow (will not delete it from the database).
 
