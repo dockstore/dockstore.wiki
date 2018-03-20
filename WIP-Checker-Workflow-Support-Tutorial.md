@@ -7,7 +7,7 @@ The term entry will be used as a generic term to refer to both tools and workflo
 
 The entry that a checker workflow is testing will be referred to as a original tool/workflow/entry.
 
-For this tutorial we will be registering a checker workflow to test a original workflow that calculates the MD5sum of a file.
+For this tutorial we will be registering a checker workflow to test an original tool that calculates the MD5sum of a file.
 https://github.com/dockstore-testing/md5sum-checker
 
 #### Quick overview of structure
@@ -16,14 +16,14 @@ One point of confusion is that a checker workflow contains a validation tool/wor
 Also like regular workflows a checker workflow can take input from an input parameter file. The checker workflow can either use the input parameter file for the original entry, or it can define its own. The second case is useful for when the validation tool/workflow has some extra parameters not required by the original entry.
 
 #### Output of checker workflow
-To ensure that a the output of a checker workflow can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
-
-#### Note on CLI usage
-For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow path.
+To ensure that checking of the output of a checker workflow can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
 
 We also recommend producing the following two output files containing the stdout and stderr respectively:
 * log.stdout
 * log.stderr
+
+#### Note on CLI usage
+For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow path.
 
 ## Adding a checker workflow
 Currently checker workflows can only be added to existing original entries. You cannot add one while manually registering a tool as of yet.
@@ -67,7 +67,7 @@ Updating a checker workflow can be done the same way as updating a normal workfl
 
 You can update the default test parameter path and the default descriptor path. Run `dockstore checker update --help` for more information.
 
-`dockstore checker update --default-descriptor-path /checker_workflow_wrapping_tool.cwl`
+`dockstore checker update --entry quay.io/dockstore-testing/md5sum-checker --default-descriptor-path /checker_workflow_wrapping_tool.cwl`
 
 This will update the default descriptor path for the checker workflow, though in this example this path is already properly set.
 
@@ -77,7 +77,7 @@ Updating versions of a checker workflow is also quite similar to updating versio
 
 You can update the descriptor path for the version. Run `dockstore checker update_version --help` for more information.
 
-`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker`
+`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker --version master --descriptor-path /checker_workflow_wrapping_tool.cwl`
 
 ## Adding/Removing test input parameter files for a version
 
