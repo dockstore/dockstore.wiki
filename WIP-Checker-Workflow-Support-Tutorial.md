@@ -29,31 +29,31 @@ For existing dockstore commands (tools and workflows), entry refers to the path 
 Currently checker workflows can only be added to existing original entries. You cannot add one while manually registering a tool as of yet.
 
 ### From the UI
-To add a checker workflow, find your original entry in either my tools or my workflows. In the info tab, there is an option to add a checker workflow.
+To add a checker workflow first find your original entry in either my tools or my workflows. In the info tab there is an option to add a checker workflow.
 
 ![Checker Workflow Add](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-add.png)
 
 When registering a checker workflow you need the following fields:
 * Default checker workflow path (path to main descriptor of the checker workflow)
-* Default test parameter file (if null will copy over from original entry)
+* Default test parameter file (if not given will copy over from original entry)
 * Descriptor type (cwl or wdl)
 
 ![Checker Workflow Register](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-register.png)
 
-Once a checker workflow has been added, you can view it by going to the info tab of the original entry. Where there used to be an add button there is now view and delete buttons. View will take you to your checker workflow page, and delete will remove the associated checker workflow (will not delete it from the database).
+Once a checker workflow has been added, you can view it by going to the info tab of the original entry. Where there used to be an add button there is now the view and delete buttons. View will take you to your checker workflow page, and delete will remove the associated checker workflow (will not delete it from the database).
 
 ### From the CLI
 Run the command `dockstore checker --help` to see all available checker workflow commands.
 For now we are interested in the add command.
 
-An example of this would be
+Using our example checker workflow, we would run the following:
 
 `dockstore checker add --entry quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum-wrapper-tool.json`
 
 This will add the checker workflow defined by `/checker_workflow_wrapping_tool.cwl` to the entry `quay.io/agduncan94/md5sum`.
 
-Note that all parameters are required, except for the input-parameter-path.
 The descriptor type will default to 'cwl' if none is provided.
+The default input parameter path will default to the default input parameter path of the parent entry.
 
 ## Updating a checker workflow
 
@@ -61,23 +61,19 @@ The descriptor type will default to 'cwl' if none is provided.
 Updating a checker workflow and associated versions can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
 
 ### From the CLI
-Updating a checker workflow can be done the same way as updating a normal workflow, though there are fewer options. The only difference is the command prefix takes the form...
-
-`dockstore checker update...`
+Updating a checker workflow can be done the same way as updating a normal workflow, though there are fewer options.
 
 You can update the default test parameter path and the default descriptor path. Run `dockstore checker update --help` for more information.
 
+Lets update the default descriptor path in our example to a new value.
 `dockstore checker update --entry quay.io/dockstore-testing/md5sum-checker --default-descriptor-path /checker_workflow_wrapping_tool.cwl`
 
 This will update the default descriptor path for the checker workflow, though in this example this path is already properly set.
 
-Updating versions of a checker workflow is also quite similar to updating versions of a workflow. Again, the difference is in the prefix of the command and what options are available. The command prefix takes the form...
+Updating versions of a checker workflow is also quite similar to updating versions of a workflow, though with fewer options. Run `dockstore checker update_version --help` for more information.
 
-`dockstore checker update_version...`
-
-You can update the descriptor path for the version. Run `dockstore checker update_version --help` for more information.
-
-`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker --version master --descriptor-path /checker_workflow_wrapping_tool.cwl`
+We can update the master version of our example checker workflow to be hidden
+`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker --version master --hidden true
 
 ## Adding/Removing test input parameter files for a version
 
@@ -85,22 +81,18 @@ You can update the descriptor path for the version. Run `dockstore checker updat
 Updating the test input parameter files associated with a checker workflow version can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
 
 ### From the CLI
-Like most commands, adding/removing test input parameter files to a checker workflow version can be done in a similar fashion as with normal workflows.
-
-`dockstore checker test_parameter...`
-
-No functionality is lost for this command. Run `dockstore checker update_version --help` for more information.
+Like most commands, adding/removing test input parameter files to a checker workflow version can be done in a similar fashion as with normal workflows. No functionality is lost for this command. Run `dockstore checker test_parameter --help` for more information.
 
 `dockstore checker test_parameter --entry quay.io/dockstore-testing/md5sum-checker --version master --add /md5sum-wrapper-tool.json`
 
-This will add the test parameter file `/md5sum-wrapper-tool.json` to the master version of the checker workflow (Though it already exists on the workflow so nothing will happen).
+This will add the test parameter file `/md5sum-wrapper-tool.json` to the master version of the checker workflow Though in our example we already added it when we added the checker workflow, so nothing will happen.
 
 ## Launching a checker workflow
 
 ### From the CLI
 Launching a checker workflow from the CLI should feel very familiar if you have launched tools or workflows on the CLI. You launch it the same as any other entry, however you use the checker mode.
 
-Below is an example of launching a checker workflow for out md5sum example.
+Below is an example of launching a checker workflow for our md5sum example.
 
 `dockstore checker launch --entry github.com/dockstore-testing/md5sum-checker --json test.json`
 
