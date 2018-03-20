@@ -3,9 +3,9 @@ NOTE: This page is under construction. None of this is guaranteed to be valid un
 Checker workflows are additional workflows you can associate with a tool or workflow. The purpose of them is to ensure that a tool or workflow, given some inputs, produces the expected outputs. Below is a visual overview of how a checker workflow looks.
 
 ![Checker Workflow Layout](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checker-workflow.png)
-The term entry will be used as a generic term to refer to both tools and workflows.
+The term "entry" will be used as a generic term to refer to both tools and workflows.
 
-The entry that a checker workflow is testing will be referred to as a original tool/workflow/entry.
+The entry that a checker workflow is testing will be referred to as an original tool/workflow/entry.
 
 For this tutorial we will be registering a checker workflow to test an original tool that calculates the MD5sum of a file.
 https://github.com/dockstore-testing/md5sum-checker
@@ -13,34 +13,34 @@ https://github.com/dockstore-testing/md5sum-checker
 #### Quick overview of structure
 One point of confusion is that a checker workflow contains a validation tool/workflow. The validation tool/workflow is what does the bulk of the validation. It is responsible for ensuring that the results of the original entry match expected results. The checker workflow refers to the workflow that connects the original entry with the validation tool/workflow, so that it can be run as one workflow.
 
-Also like regular workflows a checker workflow can take input from an input parameter file. The checker workflow can either use the input parameter file for the original entry, or it can define its own. The second case is useful for when the validation tool/workflow has some extra parameters not required by the original entry.
+Also like regular workflows, a checker workflow can take input from an input parameter file. The checker workflow can either use the input parameter file for the original entry, or it can define its own. The second case is useful when the validation tool/workflow has some extra parameters not required by the original entry.
 
 #### Output of checker workflow
-To ensure that checking of the output of a checker workflow can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
+To ensure that checking a checker workflow's output can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
 
 We also recommend producing the following two output files containing the stdout and stderr respectively:
 * log.stdout
 * log.stderr
 
 #### Note on CLI usage
-For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow path.
+For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow's path.
 
 ## Adding a checker workflow
 Currently checker workflows can only be added to existing original entries. You cannot add one while manually registering a tool as of yet.
 
 ### From the UI
-To add a checker workflow first find your original entry in either my tools or my workflows. In the info tab there is an option to add a checker workflow.
+To add a checker workflow, first find your original entry in either my tools or my workflows. In the info tab there is an option to add a checker workflow.
 
 ![Checker Workflow Add](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-add.png)
 
-When registering a checker workflow you need the following fields:
+When registering a checker workflow, you need the following fields:
 * Default checker workflow path (path to main descriptor of the checker workflow)
 * Default test parameter file (if not given will copy over from original entry)
 * Descriptor type (cwl or wdl)
 
 ![Checker Workflow Register](https://raw.githubusercontent.com/wiki/ga4gh/dockstore/checkerWorkflow/checker-workflow-register.png)
 
-Once a checker workflow has been added, you can view it by going to the info tab of the original entry. Where there used to be an add button there is now the view and delete buttons. View will take you to your checker workflow page, and delete will remove the associated checker workflow (will not delete it from the database).
+Once a checker workflow has been added, you can view it by going to the info tab of the original entry. Where there used to be an add button, there is now the view and delete buttons. View will take you to your checker workflow page, and delete will remove the associated checker workflow (will not delete it from the database).
 
 ### From the CLI
 Run the command `dockstore checker --help` to see all available checker workflow commands.
@@ -68,7 +68,7 @@ You can update the default test parameter path and the default descriptor path. 
 Lets update the default descriptor path in our example to a new value.
 `dockstore checker update --entry quay.io/dockstore-testing/md5sum-checker --default-descriptor-path /checker_workflow_wrapping_tool.cwl`
 
-This will update the default descriptor path for the checker workflow, though in this example this path is already properly set.
+This will update the default descriptor path for the checker workflow. Though in this example, this path is already properly set.
 
 Updating versions of a checker workflow is also quite similar to updating versions of a workflow, though with fewer options. Run `dockstore checker update_version --help` for more information.
 
