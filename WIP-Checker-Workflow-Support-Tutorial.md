@@ -46,11 +46,11 @@ Once a checker workflow has been added, you can view it by going to the info tab
 Run the command `dockstore checker --help` to see all available checker workflow commands.
 For now we are interested in the add command.
 
-Placeholder - Show add command
-
 An example of this would be
 
-`dockstore checker add --entry quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum.input`
+`dockstore checker add --entry quay.io/agduncan94/md5sum --descriptor-type cwl --descriptor-path /checker_workflow_wrapping_tool.cwl --input-parameter-path /md5sum-wrapper-tool.json`
+
+This will add the checker workflow defined by `/checker_workflow_wrapping_tool.cwl` to the entry `quay.io/agduncan94/md5sum`.
 
 Note that all parameters are required, except for the input-parameter-path.
 The descriptor type will default to 'cwl' if none is provided.
@@ -67,7 +67,9 @@ Updating a checker workflow can be done the same way as updating a normal workfl
 
 You can update the default test parameter path and the default descriptor path. Run `dockstore checker update --help` for more information.
 
-`dockstore checker update --default-descriptor-path /checker_workflow_wrapping_workflow.cwl`
+`dockstore checker update --default-descriptor-path /checker_workflow_wrapping_tool.cwl`
+
+This will update the default descriptor path for the checker workflow, though in this example this path is already properly set.
 
 Updating versions of a checker workflow is also quite similar to updating versions of a workflow. Again, the difference is in the prefix of the command and what options are available. The command prefix takes the form...
 
@@ -77,27 +79,38 @@ You can update the descriptor path for the version. Run `dockstore checker updat
 
 `dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker`
 
-## Adding/Removing test input parameter files
+## Adding/Removing test input parameter files for a version
 
 ### From the UI
 Updating the test input parameter files associated with a checker workflow version can be done the same way as with normal workflows. The only difference is that to get to the correct page in My Workflows you must go through the original tool or workflow, in My Tools and My Workflows respectively.
 
 ### From the CLI
-Like most commands, adding/removing test input parameter files to a checker workflow can be done in a similar fashion as with normal workflows.
+Like most commands, adding/removing test input parameter files to a checker workflow version can be done in a similar fashion as with normal workflows.
 
 `dockstore checker test_parameter...`
 
 No functionality is lost for this command. Run `dockstore checker update_version --help` for more information.
 
-`dockstore checker test_parameter --entry quay.io/dockstore-testing/md5sum-checker --add /test-file.json`
+`dockstore checker test_parameter --entry quay.io/dockstore-testing/md5sum-checker --version master --add /md5sum-wrapper-tool.json`
+
+This will add the test parameter file `/md5sum-wrapper-tool.json` to the master version of the checker workflow (Though it already exists on the workflow so nothing will happen).
 
 ## Launching a checker workflow
 
 ### From the CLI
+Launching a checker workflow from the CLI should feel very familiar if you have launched tools or workflows on the CLI. You launch it the same as any other entry, however you use the checker mode.
 
-Placeholder - example CLI command
+Below is an example of launching a checker workflow for out md5sum example.
 
-## Downloading all relevant for a checker workflow
+`dockstore checker launch --entry github.com/dockstore-testing/md5sum-checker --json test.json`
+
+In this example, test.json is a local version of the following file.
+https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum-wrapper-tool.json
+
+We also need a local version of the file we are calculating the md5sum for.
+https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum.input
+
+## Downloading all relevant files for a checker workflow
 It can be useful to have all relevant files for a checker workflow locally. This can be done with the download feature.
 
 ### From the CLI
@@ -105,4 +118,4 @@ The command for this is very simple. Again note that the entry is for the parent
 
 `dockstore checker download --entry quay.io/dockstore-testing/md5sum-checker`
 
-This will download all of the descriptor, secondary descriptor, and test parameter files in the correct directory structure.
+This will download the descriptor and any secondary descriptors, maintaining the correct directory structure.
