@@ -112,6 +112,6 @@ It can be useful to have all relevant files for a checker workflow locally. This
 ### From the CLI
 The command for this is very simple. Again note that the entry is for the parent entry, and not the checker workflow.
 
-`dockstore checker download --entry quay.io/agduncan94/my-md5sum`
+`dockstore checker download --entry quay.io/agduncan94/my-md5sum --version master`
 
 This will download the descriptor and any secondary descriptors, maintaining the correct directory structure.
