@@ -73,7 +73,7 @@ This will update the default descriptor path for the checker workflow. Though in
 Updating versions of a checker workflow is also quite similar to updating versions of a workflow, though with fewer options. Run `dockstore checker update_version --help` for more information.
 
 We can update the master version of our example checker workflow to be hidden
-`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker --version master --hidden true
+`dockstore checker update_version --entry quay.io/dockstore-testing/md5sum-checker --version master --hidden true`
 
 ## Adding/Removing test input parameter files for a version
 
@@ -85,7 +85,7 @@ Like most commands, adding/removing test input parameter files to a checker work
 
 `dockstore checker test_parameter --entry quay.io/dockstore-testing/md5sum-checker --version master --add /md5sum-wrapper-tool.json`
 
-This will add the test parameter file `/md5sum-wrapper-tool.json` to the master version of the checker workflow Though in our example we already added it when we added the checker workflow, so nothing will happen.
+This will add the test parameter file `/md5sum-wrapper-tool.json` to the master version of the checker workflow. Though in our example we already added it when we added the checker workflow, so nothing will happen.
 
 ## Launching a checker workflow
 
@@ -94,7 +94,7 @@ Launching a checker workflow from the CLI should feel very familiar if you have 
 
 Below is an example of launching a checker workflow for our md5sum example.
 
-`dockstore checker launch --entry github.com/dockstore-testing/md5sum-checker --json test.json`
+`dockstore checker launch --entry quay.io/dockstore-testing/md5sum-checker --json test.json`
 
 In this example, test.json is a local version of the following file.
 https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum-wrapper-tool.json
