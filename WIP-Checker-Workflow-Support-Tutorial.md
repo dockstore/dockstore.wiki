@@ -52,7 +52,7 @@ For now we are interested in the add command.
 
 Using our example checker workflow, we would run the following:
 
-`dockstore checker add --entry quay.io/agduncan94/my-md5sum --descriptor-type cwl --descriptor-path /checker-workflow-wrapping-tool.cwl --input-parameter-path /md5sum-wrapper-tool.json`
+`dockstore checker add --entry quay.io/agduncan94/my-md5sum --descriptor-type cwl --descriptor-path /checker-workflow-wrapping-tool.cwl --input-parameter-path checker-input-cwl.json`
 
 This will add the checker workflow defined by `/checker-workflow-wrapping-tool.cwl` to the entry `quay.io/agduncan94/my-md5sum`.
 
@@ -77,7 +77,7 @@ This will update the default descriptor path for the checker workflow. Though in
 Updating versions of a checker workflow is also quite similar to updating versions of a workflow, though with fewer options. Run `dockstore checker update_version --help` for more information.
 
 We can update the master version of our example checker workflow to be hidden
-`dockstore checker update_version --entry quay.io/agduncan94/my-md5sum --version master --hidden true`
+`dockstore checker update_version --entry quay.io/agduncan94/my-md5sum --name master --hidden true`
 
 ## Adding/Removing test input parameter files for a version
 
@@ -98,7 +98,7 @@ Launching a checker workflow from the CLI should feel very familiar if you have 
 
 Below is an example of launching a checker workflow for our md5sum example.
 
-`dockstore checker launch --entry quay.io/agduncan94/my-md5sum --json test.json`
+`dockstore checker launch --entry quay.io/agduncan94/my-md5sum:master --json test.json`
 
 In this example, test.json is a local version of the following file.
 https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json
