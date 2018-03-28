@@ -1,4 +1,10 @@
 NOTE: This page is under construction. None of this is guaranteed to be valid until this notice is removed.
+
+# Introduction
+The goal of this tutorial is to introduce the new concept of checker workflows in Dockstore, and how one would go about adding and interacting with them.
+
+This quick tutorial is meant for users with an existing knowledge of how Dockstore works. It assumes you know how to register a tool, launch a tool, etc.
+
 # Checker Workflows
 Checker workflows are additional workflows you can associate with a tool or workflow. The purpose of them is to ensure that a tool or workflow, given some inputs, produces the expected outputs. Below is a visual overview of how a checker workflow looks.
 
