@@ -33,7 +33,7 @@ For our example the second case is used. The parent tool has the input parameter
 }
 ```
 
-The checker workflow has the input parameter file [md5sum-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json)
+The checker workflow has the input parameter file [checker-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json)
 ```
 {
   "input_file": {
