@@ -34,7 +34,7 @@ We also recommend producing the following two output files containing the stdout
 For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow's path.
 
 ## Adding a checker workflow
-Currently checker workflows can only be added to existing original entries. You cannot add one while manually registering a tool as of yet.
+Currently, you cannot add a checker workflow at the same time as registration.
 
 ### From the UI
 Lets add a checker workflow for the tool described by `/md5sum/md5sum-tool.cwl` in the git repository. I already have the tool properly setup on Dockstore. For this tutorial it is assumed that you are familiar with the process for setting up tools and workflows on Dockstore.
