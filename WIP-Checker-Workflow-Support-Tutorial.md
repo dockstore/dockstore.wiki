@@ -121,3 +121,8 @@ The command for this is very simple. Again note that the entry is for the parent
 `dockstore checker download --entry quay.io/agduncan94/my-md5sum --version master`
 
 This will download the descriptor and any secondary descriptors, maintaining the correct directory structure.
+
+# Checker Workflows and the TRS
+You can interact with checker workflows using the TRS in the same way you interact with regular workflows.
+
+The Swagger UI for the the TRS endpoints can be found [here](https://dockstore.org:8443/static/swagger-ui/index.html#/GA4GH).
