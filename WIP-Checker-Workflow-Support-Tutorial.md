@@ -23,6 +23,29 @@ One point of confusion is that a checker workflow contains a validation tool/wor
 
 Also like regular workflows, a checker workflow can take input from an input parameter file. The checker workflow can either use the input parameter file for the original entry, or it can define its own. The second case is useful when the validation tool/workflow has some extra parameters not required by the original entry.
 
+For our example the second case is used. The parent tool has the input parameter file [md5sum-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum/md5sum-input-cwl.json) 
+```
+{
+  "input_file": {
+        "class": "File",
+        "path": "md5sum.input"
+    }
+}
+```
+
+The checker workflow has the input parameter file [md5sum-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json)
+```
+{
+  "input_file": {
+        "class": "File",
+        "path": "md5sum.input"
+    },
+    "expected_md5": "00579a00e3e7fa0674428ac7049423e2"
+}
+```
+
+Notice that the checker parameter file has the same content as the parent parameter file, in addition to having a checker specific parameter.
+
 #### Output of checker workflow
 To ensure that checking a checker workflow's output can be automated, it is important that the checker workflow produce consistent exit codes. We recommend using an exit code of 0 for concordant results and an exit code of note 0 for non-concordant results.
 
@@ -34,7 +57,7 @@ We also recommend producing the following two output files containing the stdout
 For existing dockstore commands (tools and workflows), entry refers to the path of a specific tool or workflow. For checker workflows, entry refers to the path of the parent entry. It does not refer to the checker workflow's path.
 
 ## Adding a checker workflow
-Currently, you cannot add a checker workflow at the same time as registration.
+Currently, you can add checker workflows to existing tools and workflows.
 
 ### From the UI
 Lets add a checker workflow for the tool described by `/md5sum/md5sum-tool.cwl` in the git repository. I already have the tool properly setup on Dockstore. For this tutorial it is assumed that you are familiar with the process for setting up tools and workflows on Dockstore.
