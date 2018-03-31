@@ -149,3 +149,14 @@ This will download the descriptor and any secondary descriptors, maintaining the
 You can interact with checker workflows using the TRS in the same way you interact with regular workflows.
 
 The Swagger UI for the the TRS endpoints can be found [here](https://dockstore.org:8443/static/swagger-ui/index.html#/GA4GH).
+
+We will go over a few of these endpoints below.
+
+## Retrieve the checker workflow
+curl -X GET "https://dockstore.org:8443/api/ga4gh/v1/tools/github.com/dockstore-testing/md5sum-checker/_cwl_checker" -H "accept: application/json"
+
+## Retrieve Primary descriptor
+curl -X GET "https://dockstore.org:8443/api/ga4gh/v1/tools/github.com/dockstore-testing/md5sum-checker/_cwl_checker/versions/master/CWL/descriptor" -H "accept: application/json"
+
+## Retrieve the Test Parameter Files
+curl -X GET "https://dockstore.org:8443/api/ga4gh/v1/tools/github.com/dockstore-testing/md5sum-checker/_cwl_checker/versions/master/CWL/tests" -H "accept: application/json"
