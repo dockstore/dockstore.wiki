@@ -23,7 +23,7 @@ One point of confusion is that a checker workflow contains a validation tool/wor
 
 Also like regular workflows, a checker workflow can take input from an input parameter file. The checker workflow can either use the input parameter file for the original entry, or it can define its own. The second case is useful when the validation tool/workflow has some extra parameters not required by the original entry.
 
-For our example the second case is used. The parent tool has the input parameter file [md5sum-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum/md5sum-input-cwl.json) 
+For our example the second case is used. The **parent tool** has the input parameter file [md5sum-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/md5sum/md5sum-input-cwl.json) 
 ```
 {
   "input_file": {
@@ -33,7 +33,7 @@ For our example the second case is used. The parent tool has the input parameter
 }
 ```
 
-The checker workflow has the input parameter file [checker-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json)
+The **checker workflow** has the input parameter file [checker-input-cwl.json](https://github.com/dockstore-testing/md5sum-checker/blob/master/checker-input-cwl.json)
 ```
 {
   "input_file": {
