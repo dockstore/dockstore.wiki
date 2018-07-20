@@ -14,6 +14,10 @@ Dockstore is looking at making it easier to launch-with more platforms. In parti
 #### More content
 Dockstore is looking at ways to collaborate in order to encourage the creation of more content. In particular, at the creation of curation tools to make it easier for privileged users to modify content, forkable content/CLI tooling to encourage using existing tools and workflows as templates, and potential partnerships for the bulk import of content. 
 
+#### More content types
+In the latter half of 2018 we want to look at supporting Jupyter and possibly other notebook formats in Dockstore.  In addition, we will explore how we might leverage services that allow users to run notebooks online.
+
+
 #### Other Priorities
 
 We also want to have a second Dockstore or a TRS deployment to demonstrate interoperability with other sites over TRS.
