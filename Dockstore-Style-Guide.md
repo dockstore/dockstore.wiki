@@ -1,0 +1,25 @@
+This is a general guide for Dockstore Developers to follow to ensure consistent style across the webservice, UI, and CLI. It is a living document, and will be continue being updated as time goes on.
+
+# UI Conventions
+A collection of conventions and guides for the [Dockstore UI](https://github.com/dockstore/dockstore-ui2).
+## Material
+* the theme we use is described in the file [material.scss](https://github.com/dockstore/dockstore-ui2/blob/develop/src/material.scss)
+* buttons in a button group should have mr-2 applied to all elements except the rightmost
+* buttons should have a short and descriptive tooltip that does not appear right away
+* raised/flat buttons should only be used for major page actions
+* only one FAB on a page at a time
+* in cards and modals, footer buttons should be text buttons unless performing a major action (ex. save new version)
+* all top level containers/divs should have at least m-1 so that they look good on mobile
+* all buttons should have unique IDs so that they can be used for testing purposes
+
+## Angular
+* observables should be unsubscribed when no longer user: see [stack overflow](https://stackoverflow.com/questions/38008334/angular-rxjs-when-should-i-unsubscribe-from-subscription/41177163#41177163)
+* use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
+* avoid using type any, use specific types or create your own
+
+# Webservice Conventions
+A collection of conventions and guides for the [Dockstore webservice](https://github.com/ga4gh/dockstore).
+
+* return 404 errors for private entries that a user does not have access to isntead of a 401 (similar to what GitHub does)
+# CLI Coventions
+A collection of conventions and guides for the [Dockstore CLI](https://github.com/ga4gh/dockstore).
