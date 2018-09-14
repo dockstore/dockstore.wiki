@@ -13,6 +13,8 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * all buttons should have unique IDs so that they can be used for testing purposes
 
 ## Angular
+* follow the [Official Angular Style Guide](https://angular.io/guide/styleguide)
+* adhere to [TSLint](https://github.com/dockstore/dockstore-ui2/blob/develop/tslint.json)
 * observables should be unsubscribed when no longer user: see [stack overflow](https://stackoverflow.com/questions/38008334/angular-rxjs-when-should-i-unsubscribe-from-subscription/41177163#41177163)
 * use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
 * avoid using type any, use specific types or create your own
@@ -21,5 +23,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 A collection of conventions and guides for the [Dockstore webservice](https://github.com/ga4gh/dockstore).
 
 * return 404 errors for private entries that a user does not have access to isntead of a 401 (similar to what GitHub does)
+* [Checkstyle](https://github.com/ga4gh/dockstore/blob/develop/checkstyle.xml) is used for checking Java style
+* [Codestyle](https://github.com/ga4gh/dockstore/blob/develop/codestyle.xml) is used by IntelliJ
 # CLI Coventions
 A collection of conventions and guides for the [Dockstore CLI](https://github.com/ga4gh/dockstore).
