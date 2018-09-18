@@ -22,7 +22,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 # Webservice Conventions
 A collection of conventions and guides for the [Dockstore webservice](https://github.com/ga4gh/dockstore).
 
-* return 404 errors for private entries that a user does not have access to isntead of a 401 (similar to what GitHub does)
+* return 404 errors for private entries that a user does not have access to instead of a 401 (similar to what GitHub does)
 * [Checkstyle](https://github.com/ga4gh/dockstore/blob/develop/checkstyle.xml) is used for checking Java style
 * [Codestyle](https://github.com/ga4gh/dockstore/blob/develop/codestyle.xml) is used by IntelliJ
 # CLI Coventions
