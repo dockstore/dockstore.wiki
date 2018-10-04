@@ -18,6 +18,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * observables should be unsubscribed when no longer user: see [stack overflow](https://stackoverflow.com/questions/38008334/angular-rxjs-when-should-i-unsubscribe-from-subscription/41177163#41177163)
 * use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
 * avoid using type any, use specific types or create your own
+* use GA4GH V2 Endpoints when possible
 
 # Webservice Conventions
 A collection of conventions and guides for the [Dockstore webservice](https://github.com/ga4gh/dockstore).
