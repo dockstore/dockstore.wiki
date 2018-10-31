@@ -1,5 +1,11 @@
 This is a general guide for Dockstore Developers to follow to ensure consistent style across the webservice, UI, and CLI. It is a living document, and will be continue being updated as time goes on.
 
+# General
+
+## Descriptor Types
+'cwl', 'wdl', and 'nfl' should be avoided as a language type as none them are mentioned in the respective official sites.  'CWL', 'WDL, and 'NFL' are the short names of the descriptor types.  'Common Workflow Language', 'Workflow Description Language', and 'Nextflow' are the long version of the descriptor types.
+
+
 # UI Conventions
 A collection of conventions and guides for the [Dockstore UI](https://github.com/dockstore/dockstore-ui2).
 ## Material
