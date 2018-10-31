@@ -20,6 +20,13 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * avoid using type any, use specific types or create your own
 * use GA4GH V2 Endpoints when possible
 
+## Notifications (User Feedback)
+Assume the user has an extremely slow connection.  Each HTTP request that is in response to a user action will take a lengthy time.  During this time, it may be a good idea to indicate to the user that sometime is happening.  Use the alert service to do this.
+- Before the request, use the alert service's start() function
+- Successful response should use the alert service's simpleSuccess() or detailedSuccess() function
+- Error response should use the alert service's simpleError() or detailedError() function
+One action, one alert sequence.
+
 # Webservice Conventions
 A collection of conventions and guides for the [Dockstore webservice](https://github.com/ga4gh/dockstore).
 
