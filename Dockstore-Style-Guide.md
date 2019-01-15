@@ -17,6 +17,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * in cards and modals, footer buttons should be text buttons unless performing a major action (ex. save new version)
 * all top level containers/divs should have at least m-1 so that they look good on mobile
 * all buttons should have unique IDs so that they can be used for testing purposes
+* use routerLink for internal links, href for external
 
 ## Angular
 * follow the [Official Angular Style Guide](https://angular.io/guide/styleguide)
