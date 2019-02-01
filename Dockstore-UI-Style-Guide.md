@@ -6,11 +6,14 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * buttons in a button group should have mr-2 applied to all elements except the rightmost
 * buttons should have a short and descriptive tooltip that does not appear right away
 * raised/flat buttons should only be used for major page actions
-* only one FAB on a page at a time
+* only one FAB (floating action button) on a page at a time
 * in cards and modals, footer buttons should be text buttons unless performing a major action (ex. save new version)
 * all top level containers/divs should have at least m-1 so that they look good on mobile
 * all buttons should have unique IDs so that they can be used for testing purposes
 * use routerLink for internal links, href for external
+* Dialog and card action buttons aligned right using `align="end"`
+* Globally disabling all elements that result in a PUT/POST/DELETE action when another similar action is being performed
+
 
 ## Angular
 * follow the [Official Angular Style Guide](https://angular.io/guide/styleguide)
