@@ -13,7 +13,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * use routerLink for internal links, href for external
 * Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="10px"`
 * Globally disabling all elements that result in a PUT/POST/DELETE action when another similar action is being performed
-* For elements with fixed with that may possibly have really long content, don't use word-wrap, use ellipsis + tooltip
+* For elements with fixed width that may possibly have really long content, don't use word-wrap, use ellipsis + tooltip
 
 
 ## Angular
