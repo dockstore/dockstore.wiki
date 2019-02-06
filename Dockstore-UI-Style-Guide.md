@@ -11,8 +11,9 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * all top level containers/divs should have at least m-1 so that they look good on mobile
 * all buttons should have unique IDs so that they can be used for testing purposes
 * use routerLink for internal links, href for external
-* Dialog and card action buttons aligned right using `align="end"`
+* Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="10px"`
 * Globally disabling all elements that result in a PUT/POST/DELETE action when another similar action is being performed
+* For elements with fixed with that may possibly have really long content, don't use word-wrap, use ellipsis + tooltip
 
 
 ## Angular
