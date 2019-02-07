@@ -34,6 +34,7 @@ Display-related checks:
 - Every HTTP error handles error 
 - Dialog errors do not close dialog
 - Form state is cleared upon first loaded or revisited as necessary
+- No 0 height elements 
 
 Code-related checks:
 - Has comments for new large methods
