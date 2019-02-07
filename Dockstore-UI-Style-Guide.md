@@ -13,7 +13,9 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * use routerLink for internal links, href for external
 * Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="10px"`
 * Globally disabling all elements that result in a PUT/POST/DELETE action when another similar action is being performed
-* For elements with fixed width that may possibly have really long content, don't use word-wrap, use ellipsis + tooltip
+* For elements with fixed width that may possibly have really long title and looks weird with word-wrap, use ellipsis + tooltip
+* In Dialogs, set focus on the save/edit/update...etc.  Set deletion dialogs, set focus on cancel instead.
+* In general, any delete button should have a confirmation dialog accompanied with it.  Unless the button is already in a dialog.
 
 
 ## Angular
