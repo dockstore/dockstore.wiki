@@ -12,7 +12,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * all buttons should have unique IDs so that they can be used for testing purposes
 * use routerLink for internal links, href for external
 * Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="10px"`
-* Globally disabling all elements that result in a PUT/POST/DELETE action when another similar action is being performed
+* Only one PUT/POST/DELETE action can occur at a time, use the alert module.  Disable all similar actions when another action is going on.
 * For elements with fixed width that may possibly have really long title and looks weird with word-wrap, use ellipsis + tooltip
 * In Dialogs, set focus on the save/edit/update...etc.  Set deletion dialogs, set focus on cancel instead.
 * In general, any delete button should have a confirmation dialog accompanied with it.  Unless the button is already in a dialog.
