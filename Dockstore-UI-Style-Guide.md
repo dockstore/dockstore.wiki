@@ -16,7 +16,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * For elements with fixed width that may possibly have really long title and looks weird with word-wrap, use ellipsis + tooltip
 * In Dialogs, set focus on the save/edit/update...etc.  Set deletion dialogs, set focus on cancel instead.
 * In general, any delete button should have a confirmation dialog accompanied with it.  Unless the button is already in a dialog.
-
+* When moving between pages, clear all alerts
 
 ## Angular
 * follow the [Official Angular Style Guide](https://angular.io/guide/styleguide)
