@@ -26,6 +26,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
 * avoid using type any, use specific types or create your own
 * use GA4GH V2 Endpoints when possible
+* use prettier for code formatting
 
 ## PR Checklist
 Display-related checks:
@@ -45,6 +46,7 @@ Code-related checks:
 - Limited duplicate code
 - Karma test for pure functions
 - Integration test for UI test
+- No inline styles
 
 ## Notifications (User Feedback)
 Assume the user has an extremely slow connection.  Each HTTP request that is in response to a user action will take a lengthy time.  During this time, it may be a good idea to indicate to the user that sometime is happening.  Use may use the global alert service to do this.
