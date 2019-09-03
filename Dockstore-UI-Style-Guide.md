@@ -18,6 +18,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * In general, any delete button should have a confirmation dialog accompanied with it.  Unless the button is already in a dialog.
 * When moving between pages, clear all alerts
 * For dialogs, the sizes to choose from are 300px (small), 500px (medium), 800px (large)
+* Do not open a dialog from a dialog. Only one dialog shown at a time. When a dialog is opened, all buttons that open dialogs are disabled.
 
 ## Angular
 * follow the [Official Angular Style Guide](https://angular.io/guide/styleguide)
