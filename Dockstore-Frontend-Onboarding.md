@@ -8,8 +8,13 @@
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
 - Linters (tslint and eslint). https://palantir.github.io/tslint/
 
-# Random Angular Pitfalls and Best Practices
+# Angular Pitfalls and Best Practices
 - https://i.redd.it/vxvcr7k93y331.jpg
+- All subscribed observables must be unsubscribed in some way (async pipe, first(), takeUntil, etc).
+- No complicated functions or logic in templates or else it's called a bajillion times
+- Component and template files should be as simple as possible. Majority of the business logic should be in the services.
+- Use `rel="noopener noreferrer"` for external links
+- Difficult but one user action should generally result in only one state change (all of it should be computed at once to maintain and consistent state).
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
