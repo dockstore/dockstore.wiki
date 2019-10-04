@@ -6,10 +6,10 @@
 - Akita (https://netbasal.gitbook.io/akita/). In particular best practices (https://netbasal.gitbook.io/akita/general/best-practices)
 - RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree)
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
+- Linters (tslint and eslint). https://palantir.github.io/tslint/
 
 # Random Angular Pitfalls and Best Practices
 - https://i.redd.it/vxvcr7k93y331.jpg
-- 
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
