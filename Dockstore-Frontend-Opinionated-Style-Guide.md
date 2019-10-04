@@ -19,6 +19,13 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * When moving between pages, clear all alerts.
 * For dialogs, the sizes to choose from are 300px (small), 500px (medium), 800px (large). Those sizes are specified in the constants.ts file.
 * Do not open a dialog from a dialog. Only one dialog shown at a time. When a dialog is opened, all buttons that open dialogs are disabled.
+* Every button has a tooltip
+* Every HTTP call triggers loading
+* Every button has a tooltip
+* Every HTTP error handles error 
+* Dialog errors do not close dialog
+* Form state is cleared upon first loaded or revisited as necessary.  Better yet, lazy load it instead.
+* No 0 height elements 
 
 ## Angular
 * Use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
@@ -30,14 +37,6 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * When creating new forms, always make it reactive
 
 ## PR Checklist
-Display-related checks:
-
-- Every HTTP call triggers loading
-- Every button has a tooltip
-- Every HTTP error handles error 
-- Dialog errors do not close dialog
-- Form state is cleared upon first loaded or revisited as necessary
-- No 0 height elements 
 
 Code-related checks:
 - Has comments for new large methods
