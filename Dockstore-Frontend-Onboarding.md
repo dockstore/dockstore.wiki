@@ -7,6 +7,7 @@
 - RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree)
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
 - Linters (tslint and eslint). https://palantir.github.io/tslint/
+- Cyress Integration Tests (https://docs.cypress.io/api/api/table-of-contents.html).  Best practices (https://docs.cypress.io/guides/references/best-practices.html)
 
 # Angular Pitfalls and Best Practices
 - https://i.redd.it/vxvcr7k93y331.jpg
