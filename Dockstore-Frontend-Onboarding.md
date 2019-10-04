@@ -12,7 +12,7 @@
 
 # Angular Pitfalls and Best Practices
 - https://i.redd.it/vxvcr7k93y331.jpg
-- All subscribed observables must be unsubscribed in some way (async pipe, first(), takeUntil, etc).
+- All subscribed observables must be unsubscribed in some way (first(), takeUntil, etc).  Better yet, use async pipe and don't subscribe at all!
 - No complicated functions or logic in templates or else it's called a bajillion times
 - Component and template files should be as simple as possible. Majority of the business logic should be in the services.
 - Use `rel="noopener noreferrer"` for external links
