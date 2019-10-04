@@ -25,6 +25,9 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * Avoid using type any, use specific types or create your own
 * Use GA4GH V2 Endpoints when possible
 * Use prettier for code formatting (this should be automatic)
+* Don't use two-way binding
+* Everything is immutable
+* When creating new forms, always make it reactive
 
 ## PR Checklist
 Display-related checks:
