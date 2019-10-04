@@ -18,7 +18,7 @@
 - Use `rel="noopener noreferrer"` for external links
 - Difficult but one user action should generally result in only one state change (all of it should be computed at once to maintain and consistent state).
 - Don't manipulate the DOM directly, that's what Angular is for.
-
+- Generate new components using the Angular CLI "generate" command
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
