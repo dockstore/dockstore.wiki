@@ -10,7 +10,7 @@
 - Linters (tslint and eslint). https://palantir.github.io/tslint/
 - Cyress Integration Tests (https://docs.cypress.io/api/api/table-of-contents.html).  Best practices (https://docs.cypress.io/guides/references/best-practices.html)
 
-# Angular Pitfalls and Best Practices
+# Pitfalls and Best Practices
 - https://i.redd.it/vxvcr7k93y331.jpg
 - All subscribed observables must be unsubscribed in some way (first(), takeUntil, etc).  Better yet, use async pipe and don't subscribe at all!
 - No complicated functions or logic in templates or else it's called a bajillion times
@@ -19,6 +19,7 @@
 - Difficult but one user action should generally result in only one state change (all of it should be computed at once to maintain and consistent state).
 - Don't manipulate the DOM directly, that's what Angular is for.
 - Generate new components using the Angular CLI "generate" command
+- Temporarily enable Strict Null Checks in the tsconfig.json and see if new code added violates it
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
