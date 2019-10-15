@@ -2,7 +2,7 @@
 # UI Conventions
 A collection of conventions and guides for the [Dockstore UI](https://github.com/dockstore/dockstore-ui2).
 ## UI Design
-* When in doubt, follow the [Google Material] Design (https://material.io/design/)
+* When in doubt, follow the [Google Material Design](https://material.io/design/)
 * the theme we use is described in the file [material.scss](https://github.com/dockstore/dockstore-ui2/blob/develop/src/material.scss)
 * buttons in a button group should have mr-2 equivalent padding between them
 * buttons should have a short and descriptive tooltip that does not appear right away
