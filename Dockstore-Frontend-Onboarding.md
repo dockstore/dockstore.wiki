@@ -4,6 +4,7 @@
 - Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli). Namely how to use "ci", "install", "ls", "update", "version", "uninstall", "run".
 - Angular (https://angular.io/docs) to skim through for general knowledge. Style guide (https://angular.io/guide/styleguide) for best practices.
 - Material Design (https://material.io/design/)
+- Angular Material Design (https://material.angular.io/)
 - Akita (https://netbasal.gitbook.io/akita/). In particular best practices (https://netbasal.gitbook.io/akita/general/best-practices)
 - RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree)
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
