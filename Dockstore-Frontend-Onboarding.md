@@ -22,6 +22,7 @@
 1. Temporarily enable Strict Null Checks in the tsconfig.json and see if new code added violates it
 1. Use enums instead of strings when possible
 1. Use `===` instead of `==` when applicable
+1. PRs with flex layout needs to actually show the content being flexed (screenshots, video, demo). Otherwise, the reviewer needs to check out the branch.
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
