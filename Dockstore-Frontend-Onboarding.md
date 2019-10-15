@@ -21,6 +21,7 @@
 1. Generate new components using the Angular CLI "generate" command
 1. Temporarily enable Strict Null Checks in the tsconfig.json and see if new code added violates it
 1. Use enums instead of strings when possible
+1. Use `===` instead of `==` when applicable
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
