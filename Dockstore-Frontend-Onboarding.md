@@ -28,4 +28,15 @@
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
 
-
+# Questions:
+1. When to use RXJS? When you're using observables (querying from Akita store)
+1. When to use Akita? When it's complicated or foresee it being complicated
+1. When to create another store (lazy-load) or use a global store? Easier to keep a clean state with lazy-loaded store
+1.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
