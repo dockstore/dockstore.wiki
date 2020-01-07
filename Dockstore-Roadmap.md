@@ -1,5 +1,30 @@
 ## Current
 
+### 2020
+
+#### TRS V2 implementation and Docker checksum harvesting
+
+As part of our commitment to implementing the final version of the GA4GH TRS standard, Dockstore will be gathering more information on the descriptors and Docker images used by workflows registered. This is a stepping stone on the route to ensuring that workflows run from Dockstore are more repeatable/reproducible. 
+
+#### Additional workflows and plugin architecture
+
+We will be refactoring parts of the Dockstore codebase to make it easier to add new workflow languages to Dockstore and accept code contributions improving our support for them. Our work in this area will first focus on implementing Galaxy workflow support as a plugin for Dockstore. 
+
+#### Expanded GitHub Apps support
+
+Implemented first for our prototype services support, we will be expanding GitHub Apps support for workflows and then tools. This will mean that Dockstore should more efficiently get up-to-date content from GitHub directly as workflows are checked in as opposed to when users login to Dockstore and manually refresh their content. 
+
+#### Lifecycle improvements
+
+As the amount of content on Dockstore increases, we find that users have more questions about how to organize older content. We plan on introducing two new states, archival and deletion to better allow workflow authors to manage their data but also to give a visual indication to users what state older content is in. 
+
+#### Behind-the-scenes process improvements
+
+The details might not be too exciting for workflow developers, but we have a number of changes going on in our infrastructure with the upshot being that we hope to move to a more frequent and automated release process for new versions of Dockstore while also making the site more robust. 
+
+
+## Historical
+
 ### 2019
 
 #### Organizations
@@ -16,8 +41,6 @@ As the CWL, WDL, and Nextflow communities evolve, we anticipate the creation of 
 #### WES CLI Proof of Concept
 Last, but not least, as the GA4GH community moves forward, the Dockstore CLI should continue being a useful toolbox. One useful feature would be to simply launch workflows not just locally but in a variety of cloud platforms by taking advantage of the GA4GH WES standard to launch workflows in compatible environments. 
 
-
-## Historical
 
 ### 2018
 
