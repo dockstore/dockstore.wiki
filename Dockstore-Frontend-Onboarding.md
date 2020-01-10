@@ -10,6 +10,7 @@
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
 - Linters (tslint and eslint). https://palantir.github.io/tslint/
 - Cyress Integration Tests (https://docs.cypress.io/api/api/table-of-contents.html).  Best practices (https://docs.cypress.io/guides/references/best-practices.html)
+- Angular Flex Layout (https://github.com/angular/flex-layout/wiki)
 
 # Pitfalls and Best Practices
 1. https://i.redd.it/vxvcr7k93y331.jpg
