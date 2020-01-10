@@ -32,7 +32,7 @@ See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-S
 # Questions:
 1. When to use RXJS? When you're using observables (querying from Akita store)
 1. When to use Akita? When it's complicated or foresee it being complicated
-1. When to create another store (lazy-load) or use a global store? Easier to keep a clean state with lazy-loaded store. Sometimes more optimal to use global store but need to manually ensure a consistent state. Generally up to develop on a case by case basis.
+1. When to create another store (lazy-load) or use a global store? Easier to keep a clean state with lazy-loaded store. Sometimes more optimal to use global store but need to manually ensure a consistent state. Generally up to developer on a case by case basis.
 1.
 1.
 1.
