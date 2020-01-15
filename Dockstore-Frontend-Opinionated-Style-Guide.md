@@ -12,13 +12,13 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * all top level containers/divs should have at least m-1 so that they look good on mobile
 * use routerLink for internal links, href for external
 * In general, despite some examples further below in this guide, avoid using pixels in your styling. Instead [use rems](https://engageinteractive.co.uk/blog/em-vs-rem-vs-px)
-* Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="10px"`
+* Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="1rem"`
 * Only one PUT/POST/DELETE action can occur at a time. Use the alert module to handle this.  Disable all similar actions when another action is going on.
 * For elements with fixed width that may possibly have a really long title and looks weird with word-wrap, use ellipsis + tooltip (this is mentioned in the Google Material Design link)
 * In most dialogs, set focus on the save/edit/update...etc.  For deletion dialogs, set focus on cancel instead.
 * In general, any delete button should have a confirmation dialog accompanied with it.  Unless the button is already in a dialog.
 * When moving between pages, clear all alerts.
-* For dialogs, the sizes to choose from are 300px (small), 500px (medium), 800px (large). Those sizes are specified in the constants.ts file.
+* For dialogs, the sizes to choose from are 30rem (small), 50rem (medium), 80rem (large). Those sizes are specified in the constants.ts file.
 * Do not open a dialog from a dialog. Only one dialog shown at a time. When a dialog is opened, all buttons that open dialogs are disabled.
 * Every button has a tooltip
 * Every HTTP call triggers loading
