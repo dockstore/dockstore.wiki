@@ -25,6 +25,15 @@
 1. Use enums instead of strings when possible
 1. Use `===` instead of `==` when applicable
 1. PRs with flex layout needs to actually show the content being flexed (multiple screenshots or video or demo). Otherwise, the reviewer needs to check out the branch.
+1. If you find yourself using ng-deep and !important on a child class of Material. Try putting:
+```
+parentHTMLTagName.className {
+  child {
+    property: value
+  }
+}
+```
+in the global styles.scss and adding that class name to the parent html tag.
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
