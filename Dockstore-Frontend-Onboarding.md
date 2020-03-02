@@ -14,6 +14,7 @@
 
 # Pitfalls and Best Practices
 1. https://i.redd.it/vxvcr7k93y331.jpg
+1. https://angular-checklist.io/default/checklist/typescript
 1. All subscribed observables must be unsubscribed in some way (first(), takeUntil, etc).  Better yet, use async pipe and don't subscribe at all!
 1. No complicated functions or logic in templates or else it's called a bajillion times
 1. Component and template files should be as simple as possible. Majority of the business logic should be in the services.
