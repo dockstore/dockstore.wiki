@@ -11,7 +11,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * in cards and modals, footer buttons should be text buttons unless performing a major action (ex. save new version)
 * all top level containers/divs should have at least m-1 so that they look good on mobile
 * use routerLink for internal links, href for external
-* In general, despite some examples further below in this guide, avoid using pixels in your styling. Instead [use rems](https://engageinteractive.co.uk/blog/em-vs-rem-vs-px)
+* Avoid using pixels in your styling. Instead [use rems](https://engageinteractive.co.uk/blog/em-vs-rem-vs-px)
 * Dialog and card action buttons aligned right using `fxLayout="row" fxLayoutAlign="end center" fxLayoutGap="1rem"`
 * Only one PUT/POST/DELETE action can occur at a time. Use the alert module to handle this.  Disable all similar actions when another action is going on.
 * For elements with fixed width that may possibly have a really long title and looks weird with word-wrap, use ellipsis + tooltip (this is mentioned in the Google Material Design link)
