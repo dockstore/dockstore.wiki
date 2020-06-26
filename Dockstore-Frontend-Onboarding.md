@@ -35,6 +35,7 @@ parentHTMLTagName.className {
 }
 ```
 in the global styles.scss and adding that class name to the parent html tag.
+1. https://christianlydemann.com/the-most-common-cypress-mistakes/
 
 # Opinionated Design Best Practices
 See https://github.com/dockstore/dockstore/wiki/Dockstore-Frontend-Opinionated-Style-Guide
