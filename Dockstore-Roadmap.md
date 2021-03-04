@@ -1,5 +1,31 @@
 ## Current
 
+### 2021
+
+#### Security and compliance
+
+Our team is hard at work on ensuring that workflows are not tampered with after making it into Dockstore. New processes and infrastructure are being created to both document and enforce current practices and improve them while aiming for compliance with regulatory standards. 
+
+#### UI/UX redesign
+
+The Dockstore site has grown organically over the last few years as new features have been added. In phases, the site will be redesigned and made more consistent, visually appealing, and easier to use.
+
+#### ORCID workflow export and multiple authors
+
+As a follow-up on end-users being able to export workflows to Zenodo for citation and posterity, we are planning on making it possible to export workflows to users' ORCID profiles for a more complete story around software citation. Additionally, we are exploring how to represent and track multiple authors and roles for workflows. 
+
+#### Multi-cloud launch with
+
+As the number of launch with partners in Dockstore increases, we find that some partners have multiple locations for their cloud platforms. We are working on making this easy and intuitive. 
+
+#### Measures of workflow quality 
+
+To round out what we are working on, we're also interested in describing and recording measures of quality for workflows, both in terms of their runtime characteristics, but also providing better transparency on the software engineering practices that have gone into particular workflows. 
+
+If you are interested in these topics or have additional suggestions, please go to our [issue tracker](https://github.com/dockstore/dockstore/issues) and vote for existing issues or create new ones. Thanks! 
+
+## Historical
+
 ### 2020
 
 #### TRS V2 implementation and Docker checksum harvesting
@@ -21,9 +47,6 @@ As the amount of content on Dockstore increases, we find that users have more qu
 #### Behind-the-scenes process improvements
 
 The details might not be too exciting for workflow developers, but we have a number of changes going on in our infrastructure with the upshot being that we hope to move to a more frequent and automated release process for new versions of Dockstore while also making the site more robust. 
-
-
-## Historical
 
 ### 2019
 
