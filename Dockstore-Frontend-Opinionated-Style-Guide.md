@@ -48,6 +48,7 @@ Code-related checks:
 - Karma test for pure functions
 - Integration test for UI test
 - No inline styles
+- No color specified in src/materialColorScheme.scss is specified again elsewhere
 
 ## Notifications (User Feedback)
 Assume the user has an extremely slow connection.  Each HTTP request that is in response to a user action will take a lengthy time.  During this time, it may be a good idea to indicate to the user that sometime is happening.  You may use the global alert service to do this.
