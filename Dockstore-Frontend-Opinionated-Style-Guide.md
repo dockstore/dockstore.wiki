@@ -50,7 +50,7 @@ Code-related checks:
 - No inline styles
 - No color specified in src/materialColorScheme.scss is specified again elsewhere
 - Tentative: Global styles that require the developer to actively use it (class styles, id styles) should have a comment that specifies a use case so that others know exactly when and what use-case to use it
-- Tentative: Component styles should have a comment that specifies a use case that none of the global styles cover. It should also have a comment that specifies why it's unlikely for any new/future components to use it. The exception is padding/margins/layout between html elements
+- Tentative: Component styles should have a comment that specifies a use case that none of the global styles cover. It should also have a comment that specifies why it's unlikely for any new/future components to use it. The exception is padding/margins/layout between html elements (which is usually covered by m-1, p-1, flexlayout, etc)
 
 ## Notifications (User Feedback)
 Assume the user has an extremely slow connection.  Each HTTP request that is in response to a user action will take a lengthy time.  During this time, it may be a good idea to indicate to the user that sometime is happening.  You may use the global alert service to do this.
