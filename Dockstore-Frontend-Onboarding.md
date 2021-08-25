@@ -12,6 +12,7 @@
 - Cyress Integration Tests (https://docs.cypress.io/api/api/table-of-contents.html).  Best practices (https://docs.cypress.io/guides/references/best-practices.html)
 - Angular Flex Layout (https://github.com/angular/flex-layout/wiki)
 - CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/)
+  - For those reluncant to get with times (https://frontstuff.io/in-defense-of-utility-first-css)
 
 # Pitfalls and Best Practices
 1. https://i.redd.it/vxvcr7k93y331.jpg
