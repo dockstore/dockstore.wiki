@@ -27,6 +27,9 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * Dialog errors do not close dialog
 * Form state is cleared upon first loaded or revisited as necessary.  Better yet, lazy load it instead.
 * No 0 height elements 
+* To determine whether or not a link opens in a new tab, see https://www.w3.org/TR/WCAG20-TECHS/G200.html
+  * Exception 1: Footer doesn't need an indicator for links that open in new windows (because it doesn't look nice)
+  * Clarification 1: Secured area is anything in the SPA
 
 ## Angular
 * Use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
