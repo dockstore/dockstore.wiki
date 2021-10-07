@@ -43,6 +43,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
   * Does the parent component have the value so that it can pass it down as an input()? If no, immediately disregard input(). We're not going to pass values through multiple children, sibling, or parent.
   * Would you need to subscribe to the value from the store in order to use it (i.e. async pipe not sufficient)? If yes, favor input() a bit more.
   * Would you need to use multiple async pipes and ` | async as unwrappedvalue` does not work? If yes, favor input() a bit more depending on how many pipes
+  * a source: https://stackoverflow.com/a/51027980
 
 ## PR Checklist
 
