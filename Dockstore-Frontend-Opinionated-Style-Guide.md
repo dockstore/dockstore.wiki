@@ -64,12 +64,14 @@ Code-related checks:
 
 ## Notifications (User Feedback)
 Assume the user has an extremely slow connection.  Each HTTP request that is in response to a user action will take a lengthy time.  During this time, it may be a good idea to indicate to the user that sometime is happening.  You may use the global alert service to do this.
-- Before the request, use the alert service's start() function
-- Successful response should use the alert service's simpleSuccess() or detailedSuccess() function
-- Error response should use the alert service's simpleError() or detailedError() function
+- Directly before the request, use the alert service's start() function
+- Successful response should immediately use the alert service's simpleSuccess() or detailedSuccess() function before performing other actions
+- Error response should immediately use the alert service's simpleError() or detailedError() function before performing other actions
 One action, one alert sequence.
 
 For complicated components that utilize Akita's error and loading states, those need to be set during the 3 locations mentioned above.
+
+
 
 Warning:
 Beware of cases where a single user action simultaneously triggers two requests.
