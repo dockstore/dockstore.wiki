@@ -68,3 +68,8 @@ Assume the user has an extremely slow connection.  Each HTTP request that is in 
 - Successful response should use the alert service's simpleSuccess() or detailedSuccess() function
 - Error response should use the alert service's simpleError() or detailedError() function
 One action, one alert sequence.
+
+For complicated components that utilize Akita's error and loading states, those need to be set during the 3 locations mentioned above.
+
+Warning:
+Beware of cases where a single user action simultaneously triggers two requests.
