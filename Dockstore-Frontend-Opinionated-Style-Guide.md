@@ -57,9 +57,9 @@ Code-related checks:
 - Integration test for UI test
 - No inline styles
 - No color specified in src/materialColorScheme.scss is specified again elsewhere
-- Tentative: Global styles that require the developer to actively use it (class styles, id styles) should have a comment that specifies a use case so that others know exactly when and what use-case to use it
+- Global styles that require the developer to actively use it (class styles, id styles) should have a comment that specifies a use case so that others know exactly when and what use-case to use it
   * Rationale: Saves other developers time styling new but similar components that share the same use-case. This also reduces inconsistency between components. https://gofishdigital.com/guide-design-consistency/#:~:text=Design%20consistency%20is%20the%20act,colors%20and%20fonts%20you%20use.
-- Tentative: Component styles should have a comment that specifies a use case that none of the global styles cover. It should also have a comment that specifies why it's unlikely for any new/future components to use it. The exception is padding/margins/layout between html elements (which is usually covered by m-1, p-1, flexlayout, etc)
+- Component styles should have a comment that specifies a use case that none of the global styles cover. It should also have a comment that specifies why it's unlikely for any new/future components to use it. The exception is padding/margins/layout between html elements (which is usually covered by m-1, p-1, flexlayout, etc)
   * Rationale: Prevents having inconsistent styles if a similar use-case is already covered in the global styles. https://gofishdigital.com/guide-design-consistency/#:~:text=Design%20consistency%20is%20the%20act,colors%20and%20fonts%20you%20use.
 
 ## Notifications (User Feedback)
