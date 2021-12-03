@@ -1,11 +1,11 @@
 # List of Readings
 
 - nvm (https://github.com/nvm-sh/nvm). Basic knowledge on how to install and use.
-- Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli). Namely how to use "ci", "install", "ls", "update", "version", "uninstall", "run".
+- Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli). Namely how to use "ci", "install", "ls", "update", "uninstall", "run".
 - Angular (https://angular.io/docs) to skim through for general knowledge. Style guide (https://angular.io/guide/styleguide) for best practices.
 - Material Design (https://material.io/design/)
 - Angular Material Design (https://material.angular.io/)
-- Akita (https://netbasal.gitbook.io/akita/). In particular best practices (https://netbasal.gitbook.io/akita/general/best-practices)
+- Akita (https://datorama.github.io/akita/docs/store). In particular best practices (https://datorama.github.io/akita/docs/best-practices)
 - RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree)
 - Skim over what ECMAScript is (https://en.wikipedia.org/wiki/ECMAScript)
 - Linters (tslint and eslint). https://palantir.github.io/tslint/
