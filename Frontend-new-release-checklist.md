@@ -5,9 +5,9 @@ This document explains what should be done on the start of a new release (on dev
 - run `npx ng version` to double check that everything Angular is updated to the correct version
 - update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
 - manually update latest versions of certain dependencies of note (Akita, Cytoscape, Cypress, etc)
-- Create a new Angular project using the new CLI and:
-  - check that .browserslistrc hasn't greatly changed. If it has, consider switching to the new one.
-  - check that the src/polyfills.ts hasn't greatly changed. If it has, consider switching to the new one.
+- Create a new Angular project using the new CLI and check that the following hasn't greatly changed. If it has, consider switching to the new one:
+  - check that .browserslistrc
+  - check that the src/polyfills.ts 
 
 Not frontend:
 - update WDL version
