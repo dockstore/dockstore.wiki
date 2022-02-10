@@ -6,7 +6,7 @@ This document explains what should be done at the start of a new release (on dev
 1. Create a new Angular project using the new CLI and check that the following hasn't greatly changed. If it has, consider switching to the new one:
    - .browserslistrc
    - src/polyfills.ts 
-1. Check that Angular packages that aren't used by the new Angular version is removed. Info about existing packages (Feb 10, 2022):
+1. Check that Angular packages that aren't used by the new Angular version are removed. Info about existing packages (Feb 10, 2022):
 ```
   "dependencies": {
     "@angular/animations": default angular
