@@ -1,4 +1,4 @@
-This document explains what should be done on the start of a new release (on develop right after a major/minor release to prod).
+This document explains what should be done at the start of a new release (on develop right after a major/minor release to prod).
 
 1. update node (which updates npm) to the latest LTS version (https://nodejs.org/en/) by changing https://github.com/dockstore/dockstore-ui2/blob/develop/.nvmrc . May need to update Angular below first.
 1. update Angular by following https://update.angular.io/ . `--force` may be required due to technical debt.
