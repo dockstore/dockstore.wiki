@@ -39,7 +39,7 @@ This document explains what should be done at the start of a new release (on dev
     "dompurify": Angular built-in sanitizer doesn't allow enough customization, dompurify does.
     "file-saver": zip endpoint?
     "jquery": bootstrap dependency?
-    "material-design-icons-iconfont": ?
+    "material-design-icons-iconfont": For google material design icons, sourced from a more up-to-date package.
     "ng2-ui-auth": Oauth that isn't entirely compatible with any recent Angular versions
     "ngx-markdown": Markdown display in a variety of places
     "ngx-sharebuttons": Share icons on the public pages of entries
