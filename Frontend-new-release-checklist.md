@@ -36,7 +36,7 @@ This document explains what should be done at the start of a new release (on dev
     "cytoscape": for DAG
     "cytoscape-dagre": for DAG
     "cytoscape-popper": for DAG pop ups
-    "dompurify": ?
+    "dompurify": Angular built-in sanitizer doesn't allow enough customization, dompurify does.
     "file-saver": zip endpoint?
     "jquery": bootstrap dependency?
     "material-design-icons-iconfont": ?
