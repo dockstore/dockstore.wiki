@@ -85,7 +85,7 @@ This document explains what should be done at the start of a new release (on dev
     "ts-loader": ?
     "ts-node": ?
     "tslint-config-prettier": ?
-    "typescript": ?
+    "typescript": default angular
   }
 ```
 1. update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
