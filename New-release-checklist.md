@@ -1,5 +1,7 @@
 This document explains what should be done at the start of a new release (on develop right after a major/minor release to prod).
 
+## Front-end
+
 1. update node (which updates npm) to the latest LTS version (https://nodejs.org/en/) by changing https://github.com/dockstore/dockstore-ui2/blob/develop/.nvmrc . May need to update Angular below first.
 1. update Angular by following https://update.angular.io/ . `--force` may be required due to technical debt.
 1. run `npx ng version` to double check that everything Angular is updated to the correct version
@@ -91,8 +93,16 @@ This document explains what should be done at the start of a new release (on dev
 1. update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
 1. manually update latest versions of certain dependencies of note (Akita, Cytoscape, Cypress, Karma, etc)
 
+## Webservice and CLI
 
-Not frontend:
-- update WDL version
+### General software dependencies
+- update Dropwizard
+- update Java
+- update postgres
+- update Maven
+
+### Bioinformatics dependencies
+- update WDL bindings version 
+- update Cromwell version
 - update Nextflow version
 - update cwltool version
