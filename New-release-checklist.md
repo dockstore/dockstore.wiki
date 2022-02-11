@@ -55,7 +55,7 @@ This document explains what should be done at the start of a new release (on dev
   },
   "devDependencies": {
     "@angular-devkit/build-angular": default angular
-    "@angular-eslint/builder": eslint
+    "@angular-eslint/builder": eslint (apparently normal for eslint to have 8 packages)
     "@angular-eslint/eslint-plugin": eslint
     "@angular-eslint/eslint-plugin-template": eslint
     "@angular-eslint/schematics": eslint
@@ -90,7 +90,8 @@ This document explains what should be done at the start of a new release (on dev
     "typescript": default angular
   }
 ```
-1. update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
+
+6. update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
 1. manually update latest versions of certain dependencies of note (Akita, Cytoscape, Cypress, Karma, etc)
 
 ## Webservice and CLI
