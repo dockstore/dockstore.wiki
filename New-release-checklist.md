@@ -48,7 +48,7 @@ This document explains what should be done at the start of a new release (on dev
     "ngx-window-token": ?
     "rxjs": default angular
     "ts-md5": gravatar Md5 hash
-    "tslib": ?
+    "tslib": default angular
     "tsutils": ?
     "uuid": to track API calls in custom-header.interceptor.ts
     "zone.js": default angular
