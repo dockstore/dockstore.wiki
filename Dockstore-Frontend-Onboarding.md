@@ -13,7 +13,7 @@
 | RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree) | Read when applicable | N/A |
 | ECMAScript (https://en.wikipedia.org/wiki/ECMAScript) | Just skim through it | 1 minute |
 | ESlint (https://eslint.org/) | Know what it does | 1 minute |
-| Cyress (https://docs.cypress.io/guides/overview/why-cypress).  Best practices (https://docs.cypress.io/guides/references/best-practices.html) | Read when writing tests | 15 minutes |
+| Cypress (https://docs.cypress.io/guides/overview/why-cypress).  Best practices (https://docs.cypress.io/guides/references/best-practices.html) | Read when writing tests | 15 minutes |
 | Angular Flex Layout (https://github.com/angular/flex-layout/wiki) | Use when applicable | N/A |
 | CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/) and (https://frontstuff.io/in-defense-of-utility-first-css) | Enough to understand consistency, modularity, reusability | 20 mins |
 
