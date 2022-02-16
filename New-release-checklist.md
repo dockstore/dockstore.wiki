@@ -47,7 +47,7 @@ This document explains what should be done at the start of a new release (on dev
     "ngx-sharebuttons": Share icons on the public pages of entries
     "ngx-window-token": ?
     "rxjs": default angular
-    "ts-md5": ?
+    "ts-md5": gravatar Md5 hash
     "tslib": ?
     "tsutils": ?
     "uuid": to track API calls in custom-header.interceptor.ts
