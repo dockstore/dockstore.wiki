@@ -45,11 +45,9 @@ This document explains what should be done at the start of a new release (on dev
     "ng2-ui-auth": Oauth that isn't entirely compatible with any recent Angular versions
     "ngx-markdown": Markdown display in a variety of places
     "ngx-sharebuttons": Share icons on the public pages of entries
-    "ngx-window-token": ?
     "rxjs": default angular
     "ts-md5": gravatar Md5 hash
     "tslib": default angular
-    "tsutils": ?
     "uuid": to track API calls in custom-header.interceptor.ts
     "zone.js": default angular
   },
@@ -84,9 +82,7 @@ This document explains what should be done at the start of a new release (on dev
     "license-checker": security thing
     "lint-staged": eslint, prettier as well as git secrets
     "prettier": prettier 
-    "ts-loader": ?
     "ts-node": to generate src/app/footer/versions.ts
-    "tslint-config-prettier": ?
     "typescript": default angular
   }
 ```
