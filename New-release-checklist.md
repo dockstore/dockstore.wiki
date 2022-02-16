@@ -30,7 +30,7 @@ This document explains what should be done at the start of a new release (on dev
     "@material-extended/mde": a single popup that should be changed and this package removed
     "@ngneat/forms-manager": very few forms that should probably be removed because Angular's default is sufficient
     "@ngx-lite/json-ld": for json-ld
-    "academicons": icons somewhere?
+    "academicons": for DOI icon in the export to ORCID
     "ace-builds": for ace editor used for hosted workflows
     "angular-tag-cloud-module": ES tag cloud
     "bodybuilder": elasticsearch query builder
