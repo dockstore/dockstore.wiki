@@ -63,7 +63,6 @@ This document explains what should be done at the start of a new release (on dev
     "@angular/language-service": code editor helper https://angular.io/guide/language-service
     "@datorama/akita-ngdevtools": for state management throughout the site
     "@types/cytoscape": for DAG
-    "@types/elastic.js": ?
     "@types/elasticsearch": For elasticsearch SearchResponse and Explanation
     "@types/jasmine": default angular for testing
     "@types/jquery": bootstrap shouldn't need it?
