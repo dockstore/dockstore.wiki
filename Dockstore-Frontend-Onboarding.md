@@ -15,7 +15,7 @@
 | ESlint (https://eslint.org/) | Know what it does | 1 minute |
 | Cypress (https://docs.cypress.io/guides/overview/why-cypress).  Best practices (https://docs.cypress.io/guides/references/best-practices.html) | Read when writing tests | 15 minutes |
 | Angular Flex Layout (https://github.com/angular/flex-layout/wiki) | Use when applicable | N/A |
-| CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/) and (https://frontstuff.io/in-defense-of-utility-first-css) | Enough to understand consistency, modularity, reusability | 20 mins |
+| CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/) and (https://frontstuff.io/in-defense-of-utility-first-css) | Read when writing CSS to understand consistency, modularity, reusability | 20 mins |
 
 # Pitfalls and Best Practices
 1. https://i.redd.it/vxvcr7k93y331.jpg
