@@ -50,7 +50,7 @@ This document explains what should be done at the start of a new release (on dev
     "ts-md5": ?
     "tslib": ?
     "tsutils": ?
-    "uuid": ?
+    "uuid": to track API calls in custom-header.interceptor.ts
     "zone.js": default angular
   },
   "devDependencies": {
