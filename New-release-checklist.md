@@ -93,6 +93,7 @@ This document explains what should be done at the start of a new release (on dev
 
 6. update minor/patch versions of all dependencies using `npm update`. `--legacy-peer-deps` may be required due to technical debt.
 1. manually update latest versions of certain dependencies of note (Akita, Cytoscape, Cypress, Karma, etc)
+1. Check and see if the open-api-generator (used to generate Angular Typescript files for OpenAPI and swagger) is worth updating
 
 ## Webservice and CLI
 
