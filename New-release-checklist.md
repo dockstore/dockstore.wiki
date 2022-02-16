@@ -85,7 +85,7 @@ This document explains what should be done at the start of a new release (on dev
     "lint-staged": eslint, prettier as well as git secrets
     "prettier": prettier 
     "ts-loader": ?
-    "ts-node": ?
+    "ts-node": to generate src/app/footer/versions.ts
     "tslint-config-prettier": ?
     "typescript": default angular
   }
