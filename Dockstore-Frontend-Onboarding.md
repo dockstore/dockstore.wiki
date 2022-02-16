@@ -2,7 +2,7 @@
 
 - nvm (https://github.com/nvm-sh/nvm). Basic knowledge on how to install and use.
 - Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli). Namely how to use "ci", "install", "ls", "update", "uninstall", "run".
-- Angular (https://angular.io/docs) to skim through for general knowledge. Style guide (https://angular.io/guide/styleguide) for best practices.
+- Angular (https://angular.io/docs) to skim through for general knowledge. Style guide (https://angular.io/guide/styleguide) for best practices. https://books.ninja-squad.com/angular for more knowledge (Ask around for it).
 - Material Design (https://material.io/design/)
 - Angular Material Design (https://material.angular.io/)
 - Akita (https://datorama.github.io/akita/docs/store). In particular best practices (https://datorama.github.io/akita/docs/best-practices)
