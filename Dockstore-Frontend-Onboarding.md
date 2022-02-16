@@ -1,21 +1,21 @@
 # List of Readings
 
-| Reading  | Description  | Estimated Time | 
-| ------------- | ------------- | ------------- |
-| nvm (https://github.com/nvm-sh/nvm)  | Basic knowledge on how to install and use.  | 1 minute |
-| Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli)  | Basic knowledge on how to install and use.  Namely how to use "ci", "install", "ls", "update", "uninstall", "run"  | 5 minutes |
-| Angular (https://angular.io/docs) | To skim through for general knowledge. Revisited during specific cases | N/A |
-| Angular Style Guide (https://angular.io/guide/styleguide) | Best practices | 45 minutes|
-| Angular Ninja Book (https://books.ninja-squad.com/angular) | More detailed knowledge. Optional. Use when needed. ask around for it. | N/A |
-| Material Design (https://material.io/design/) | Read when applicable | N/A |
-| Angular Material Design (https://material.angular.io/) | Read when applicable | N/A |
-| Akita (https://datorama.github.io/akita/docs/store). In particular best practices (https://datorama.github.io/akita/docs/best-practices) | Read when applicable | N/A |
-| RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree) | Read when applicable | N/A |
-| ECMAScript (https://en.wikipedia.org/wiki/ECMAScript) | Just skim through it | 1 minute |
-| ESlint (https://eslint.org/) | Know what it does | 1 minute |
-| Cypress (https://docs.cypress.io/guides/overview/why-cypress).  Best practices (https://docs.cypress.io/guides/references/best-practices.html) | Read when writing tests | 15 minutes |
-| Angular Flex Layout (https://github.com/angular/flex-layout/wiki) | Use when applicable | N/A |
-| CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/) and (https://frontstuff.io/in-defense-of-utility-first-css) | Read when writing CSS to understand consistency, modularity, reusability | 20 mins |
+| Reading  | Description  | 
+| ------------- | ------------- | 
+| nvm (https://github.com/nvm-sh/nvm)  | Basic knowledge on how to install and use.  | 
+| Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli)  | Basic knowledge on how to install and use.  Namely how to use "ci", "install", "ls", "update", "uninstall", "run"  | 
+| Angular (https://angular.io/docs) | To skim through for general knowledge. Revisited during specific cases | 
+| Angular Style Guide (https://angular.io/guide/styleguide) | Best practices | 
+| Angular Ninja Book (https://books.ninja-squad.com/angular) | More detailed knowledge. Optional. Use when needed. ask around for it. | 
+| Material Design (https://material.io/design/) | Read when applicable | 
+| Angular Material Design (https://material.angular.io/) | Read when applicable | 
+| Akita (https://datorama.github.io/akita/docs/store). In particular best practices (https://datorama.github.io/akita/docs/best-practices) | Read when applicable | 
+| RXJS (https://rxjs-dev.firebaseapp.com/). In particular (https://rxjs-dev.firebaseapp.com/operator-decision-tree) | Read when applicable | 
+| ECMAScript (https://en.wikipedia.org/wiki/ECMAScript) | Just skim through it | 
+| ESlint (https://eslint.org/) | Know what it does | 
+| Cypress (https://docs.cypress.io/guides/overview/why-cypress).  Best practices (https://docs.cypress.io/guides/references/best-practices.html) | Read when writing tests | 
+| Angular Flex Layout (https://github.com/angular/flex-layout/wiki) | Use when applicable | 
+| CSS usage (https://adamwathan.me/css-utility-classes-and-separation-of-concerns/) and (https://frontstuff.io/in-defense-of-utility-first-css) | Read when writing CSS to understand consistency, modularity, reusability | 
 
 # Pitfalls and Best Practices
 1. https://i.redd.it/vxvcr7k93y331.jpg
