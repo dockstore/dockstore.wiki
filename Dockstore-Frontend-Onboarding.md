@@ -1,6 +1,6 @@
 # List of Readings
 
-| Reading  | Description  | Estimate Time | 
+| Reading  | Description  | Estimated Time | 
 | ------------- | ------------- | ------------- |
 | nvm (https://github.com/nvm-sh/nvm)  | Basic knowledge on how to install and use.  | 1 minute |
 | Basic NPM commands (https://docs.npmjs.com/cli-documentation/cli)  | Basic knowledge on how to install and use.  Namely how to use "ci", "install", "ls", "update", "uninstall", "run"  | 5 minutes |
