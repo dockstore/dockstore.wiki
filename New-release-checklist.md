@@ -99,7 +99,7 @@ This document explains what should be done at the start of a new release (on dev
 - update Maven
 
 ### Bioinformatics dependencies
-- update WDL bindings version 
-- update Cromwell version
-- update Nextflow version
-- update cwltool version
+- update WDL bindings version (https://github.com/dockstore/dockstore/blob/develop/dockstore-webservice/src/main/java/io/dockstore/webservice/languages/WDLHandler.java)
+- update Cromwell version (https://github.com/dockstore/dockstore/blob/develop/bom-internal/pom.xml#L71)
+- update Nextflow version (https://github.com/dockstore/dockstore/blob/develop/dockstore-common/src/main/java/io/dockstore/common/NextflowUtilities.java#L44)
+- update cwltool version (create another file in https://github.com/dockstore/dockstore/tree/develop/dockstore-webservice/src/main/resources/requirements)
