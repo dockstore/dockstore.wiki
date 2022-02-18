@@ -30,6 +30,7 @@ A collection of conventions and guides for the [Dockstore UI](https://github.com
 * To determine whether or not a link opens in a new tab, see https://www.w3.org/TR/WCAG20-TECHS/G200.html
   * Exception 1: Footer doesn't need an indicator for links that open in new windows (because it doesn't look nice)
   * Clarification 1: Secured area is anything in the SPA
+* When handling a page where the size of user generated content is a variable, use flexbox on the containing div and allow for row wrap when user content cannot fit in allocated space (refer to [this]( https://github.com/dockstore/dockstore-ui2/pull/1458) PR for additional details)
 
 ## Angular
 * Use [JSDoc](http://usejsdoc.org/about-getting-started.html) for documentation
