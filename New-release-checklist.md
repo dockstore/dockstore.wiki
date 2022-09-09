@@ -3,7 +3,7 @@ This document explains what should be done at the start of a new release (on dev
 ## Front-end
 
 1. update node (which updates npm) to the latest LTS version (https://nodejs.org/en/) by changing https://github.com/dockstore/dockstore-ui2/blob/develop/.nvmrc . May need to update Angular below first.
-1. update Angular by following https://update.angular.io/ . `--force` may be required due to technical debt.
+1. update Angular by following https://update.angular.io/ . `--force` and `--allow-dirty` may be required due to technical debt (not sure if it's technical debt, see [StackOverflow](https://stackoverflow.com/questions/56773528/repository-is-not-clean-please-commit-or-stash-any-changes-before-updating-in-a)).
 1. run `npx ng version` to double check that everything Angular is updated to the correct version
 1. Create a new Angular project using the new CLI and check that the following hasn't greatly changed. If it has, consider switching to the new one:
    - .browserslistrc
