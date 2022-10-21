@@ -103,3 +103,7 @@ This document explains what should be done at the start of a new release (on dev
 - update Cromwell version (https://github.com/dockstore/dockstore/blob/develop/bom-internal/pom.xml#L71)
 - update Nextflow version (https://github.com/dockstore/dockstore/blob/develop/dockstore-common/src/main/java/io/dockstore/common/NextflowUtilities.java#L44)
 - update cwltool version (create another file in https://github.com/dockstore/dockstore/tree/develop/dockstore-webservice/src/main/resources/requirements)
+
+## Infrastructure
+
+1. Update RDS engine version in [database CloudFormation template](https://github.com/dockstore/dockstore-deploy/blob/3ee1b0b5c5e183c2477aab3416f3731aea238bcc/database.yml.template#L54) and [docker-compose file](https://github.com/dockstore/dockstore/blob/ac40a7e5adf240d6072c5be8f98d4214fa8ab542/docker-compose.yml#L45).
