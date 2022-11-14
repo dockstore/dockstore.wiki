@@ -1,5 +1,28 @@
 ## Current
 
+### 2023
+
+In the past year, we ended up wrapping up our initial phase of working to improve our security and compliance, both deployment and process. The majority of the UI/UX redesign has been finished except for a new user dashboard and multi-cloud launch ended up being used by the Galaxy community. 
+
+In the upcoming year, we plan on focusing on several themes. 
+
+#### Measures of workflow quality 
+
+We're continuing to work on describing and recording measures of quality for workflows, both in terms of their runtime characteristics, but also providing better transparency on the software engineering practices that have gone into particular workflows. We would like to provide better transparency to our users on performance and validity of workflows. 
+
+#### Notebook Integration
+
+We will be working on several flavors of notebooks as we attempt to bring a Dockstore-flavour to the world of sharing reproducible and portable notebooks in the sciences. 
+
+#### Improving Search
+
+Building on measures of workflow quality, but not completely described by it we also want to give options to curate and/or filter workflows based on measures of quality. This would improve user ability to find relevant or helpful workflows while providing users with more knobs and dials to improve the ability to find workflows both as a user and as a workflow developer. 
+
+If you are interested in these topics or have additional suggestions, please go to our [issue tracker](https://github.com/dockstore/dockstore/issues) and vote for existing issues or create new ones. Thanks! 
+
+
+## Historical
+
 ### 2021
 
 #### Security and compliance
@@ -23,8 +46,6 @@ As the number of launch with partners in Dockstore increases, we find that some 
 To round out what we are working on, we're also interested in describing and recording measures of quality for workflows, both in terms of their runtime characteristics, but also providing better transparency on the software engineering practices that have gone into particular workflows. 
 
 If you are interested in these topics or have additional suggestions, please go to our [issue tracker](https://github.com/dockstore/dockstore/issues) and vote for existing issues or create new ones. Thanks! 
-
-## Historical
 
 ### 2020
 
